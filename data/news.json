@@ -1,80 +1,122 @@
 {
- "updated": "2026-12-06T03:11:18.513937+00:00",
+ "updated": "2026-12-06T13:18:28.864659+00:00",
  "trending": [
   {
-   "title": "Snowfall brings Himachals Lahaul-Spiti to a standstill, 137 roads closed",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPU0RVVTVtZ2dqRzdjRnVwazVFWGlJdGNibXo1WWQzTy1lSXR2RU9QUVZoQkZNQm1seTE2TjZFRWR6bDQ3QWZWTnJ1TXZEMjI4VU15azVDaXd1RVBRVDZ0MHZFMHRTX1o3MmRrTUJSQ3g3N1EtWk9zZ1RaZzVmOXVGZFE4NC03aDZfU2F2VEVjdVFmOTBrRlBuaGVUN3p3bUx3M05oODZieHFjRjdpci1zRS1Ea21hdW1fNEHSAboBQVVfeXFMT1NEVVU1bWdnakc3Y0Z1cGs1RVhpSXRjYm16NVlkM08tZUl0dkVPUFFWaEJGTUJtbHkxNk42RUVkemw0N0FmVk5ydU12RDIyOFVNeWs1Q2l3dUVQUVQ2dDB2RTB0U19aNzJka01CUkN4NzdRLVpPc2dUWmc1Zjl1RmRRODQtN2g2X1NhdlRFY3VRZjkwa0ZQbmhlVDd6d21MdzNOaDg2YnhxY0Y3aXItc0UtRGttYXVtXzRB?oc=5",
-   "source": "The Tribune",
-   "date": "2026-12-05T19:53:33+00:00"
-  },
-  {
-   "title": "U.S. inbound travel recovery may stretch to 2030",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQclRwcVdWUU1FdWtLc1ppckV2M3NBNnREX3ZsQ3ZsYVluM0t4Y2ZwR2Mza3lpT2hYRzM0OHU1My1qMnVBZndjTXNGS1lhSXFhS3J0eWtVUTIzRnVMVGE0QzJJblpNanBQMmpuWGtuUFVyMkZaRzFqZTREdHF6UHRtWFozclY5RmdZ?oc=5",
-   "source": "Asian Hospitality",
-   "date": "2026-12-05T18:13:41+00:00"
-  },
-  {
-   "title": "Harry Potter dominates India's audiobook charts as fantasy and sci-fi drive listening trends: Audible",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWFlseDFiQlZrZXUtaFZYOE1vR29wRnRYbzlKcG1pMUVEVTljYmlYOUVqbmUtTUxySnJqZlR0cTlHVGotQkRuYXJudmFVU3JvQTVWdFZucEVUc1AydzlkLWpzanBvNERIMFRGM25WRlRiR1FEV3gzUUI5UUYxQkgzSmpwYTA5THBDZnhlTlFHLVdlVmNGcTFVUTZka2ZPOUV2Y2ZoWjlTbGFobHF2Nk1wWk1EUmZraEVZWG5sdGlieDNNdHhBS3VBN3cwSXI4NmZDYUIzTmxHUFo3ODZ6bzFiSkVTTVVrYjjSAecBQVVfeXFMTVhZbHgxYkJWa2V1LWhWWDhNb0dvcEZ0WG85SnBtaTFFRFU5Y2JpWDlFam5lLU1MckpyamZUdHE5R1RqLUJEbmFybnZhVVNyb0E1VnRWbnBFVHNQMnc5ZC1qc2pwbzRESDBURjNuVkZUYkdRRFd4M1FCOVFGMUJIM0pqcGEwOUxwQ2Z4ZU5RRy1XZVZjRnExVVE2ZGtmTzlFdmNmaFo5U2xhaGxxdjZNcFpNRFJma2hFWVhubHRpYngzTXR4QUt1QTd3MElyODZmQ2FCM05sR1BaNzg2em8xYkpFU01Va2I4?oc=5",
+   "title": "OTT releases this week: O Saathi Re, Dalimb, Sacred Jewel and more titles to watch",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQ2lMN1pLbXNTaTJKLXVKY081M1pQanlndXU2R251bVd5VF9yZXJfR3E2OVRXVUxiX0cxS3ZuUlh2X2NLNFNDdXhfMzcxbmV0Y2FvcTNlb1g3TUdwUU1nbHlILWgwOWZyN0hNWG9HdTZYWGFrY3FJZFA5TWxOdzBNbXQ1VXNhRnhSQml2LUhqckpQZlJyWkxXa01LeXp0VHM1UXo1TGtPNzM2cExsdGJ4N3N3bENJaTMxcjZibEIyV05US3J6SHhpZ25JYVd3aWhDSDFnTWFKSWxxQ1pad2ZhcDllOEUzV2dqVEHSAeoBQVVfeXFMUENpTDdaS21zU2kySi11SmNPNTNaUGp5Z3V1NkdudW1XeVRfcmVyX0dxNjlUV1VMYl9HMUt2blJYdl9jSzRTQ3V4XzM3MW5ldGNhb3EzZW9YN01HcFFNZ2x5SC1oMDlmcjdITVhvR3U2WFhha2NxSWRQOU1sTncwTW10NVVzYUZ4UkJpdi1IanJKUGZSclpMV2tNS3l6dFRzNVF6NUxrTzczNnBMbHRieDdzd2xDSWkzMXI2YmxCMldOVEtyekh4aWduSWFXd2loQ0gxZ01hSklscUNaWndmYXA5ZThFM1dnalRB?oc=5",
    "source": "Storyboard18",
-   "date": "2026-12-05T12:53:01+00:00"
+   "date": "2026-12-06T12:46:02+00:00"
   },
   {
-   "title": "Tourism Malaysia targets South India, bets on cinema ads, adventure and edu-tourism",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQXFybXIxZzc4cFBMZHRPVWJPb0gtaGJ3M29nVTJoN0tXY2ktWG9CdHB0allZQ3VSUGFGN2pUdlJFNGlEbFpzNGpCVXRZaTV6ajlqQjBsQ19RSG5SVkgyU1d6U0JsSEFFTmRuOVFKMDRycTh5c1hNbllta01NSm91SFhhQ0owaXZYV2hXMXA1aGlEZEw3MFc2Q0stcC1TeGlzM3FXbnZHR3EwZmUzWm9la2I2REVGN3NzRV9lYw?oc=5",
-   "source": "TravelBiz Monitor",
-   "date": "2026-12-05T12:17:04+00:00"
+   "title": "Around the World in 193 Countries: Per Besson on the Art of Getting Lost and Finding Humanity",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMUpaVjhlWFFpbUo0WmpqdHJHQTRiblM0MW05Vm9pOE1neFJBbmo2N1lfVlI0VHR0NmU1QkZCS3BtQWcyVmQyOEVZN3NmZjhGNjd3T2Nub2hhUE9idlVkVVpyWmk1MzZVaGpnTDdXaUJheUJycTJtMzVPNmVSRTkycXFn?oc=5",
+   "source": "Travel Daily News Asia-Pacific",
+   "date": "2026-12-06T12:14:38+00:00"
   },
   {
-   "title": "Who is Ryan Nene? Madhuri Dixit's son gets Y Combinator backing for AI startup",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSXI1ZkZPcWN1X0Nad2V0TGNqQy1vSEo3X1FYelk4SEs5bWwxZTljTjQ3WUp1TkVqdWdQQnV4dVowTW9KbDliUFJLZm9ETy1jVmtoT2FZTFh0bUlfdk0wQ29SdUdWZFFJeW1RUWw4NkgxVjhKT2tUQjhIRmpCV09rQUhCaF9CYnROUDY2cTRWS3ctdnBuOXFOeHlOZ1hiR0dVckFtcE9aYm94bUhvZmgySWg5QlkxRURiX200Rmd4cGZUMFBYLXQtQdIByAFBVV95cUxQSXI1ZkZPcWN1X0Nad2V0TGNqQy1vSEo3X1FYelk4SEs5bWwxZTljTjQ3WUp1TkVqdWdQQnV4dVowTW9KbDliUFJLZm9ETy1jVmtoT2FZTFh0bUlfdk0wQ29SdUdWZFFJeW1RUWw4NkgxVjhKT2tUQjhIRmpCV09rQUhCaF9CYnROUDY2cTRWS3ctdnBuOXFOeHlOZ1hiR0dVckFtcE9aYm94bUhvZmgySWg5QlkxRURiX200Rmd4cGZUMFBYLXQtQQ?oc=5",
+   "title": "Air India probes alleged irregularities in engineering contracts, executives under scanner",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQdl94OTZoazFtMDZsa1h5U2xvNTZQVkdWQXVvUWlVYU5mbVRLdHNXMVotNVRIaVpZZzExcHk0TW1oMDlxd1BSRHN6ZHEzcF9vZVF0RjVTVnpQbDJ2MXV6SVZVQURUb1VpSzRxTXhzQ29LRHJfcUMzcGJSRVBjdUMxS1lSczlRZDk4WlhwZkpOZ0NzT3QwUF8yZXRLMWtfOEs3ZzVLZjBiYTBrRG9ibVFiYWdLMEhIdXUyb3AxVlY1cS1WWVFoUWZSUjhoX3ViZ1d0a0NiZC1DUzNJTWJib2h6UWdaTmM4S0lXMms00gHrAUFVX3lxTFB2X3g5NmhrMW0wNmxrWHlTbG81NlBWR1ZBdW9RaVVhTmZtVEt0c1cxWi01VEhpWllnMTFweTRNbWgwOXF3UFJEc3pkcTNwX29lUXRGNVNWelBsMnYxdXpJVlVBRFRvVWlLNHFNeHNDb0tEcl9xQzNwYlJFUGN1QzFLWVJzOVFkOThaWHBmSk5nQ3NPdDBQXzJldEsxa184SzdnNUtmMGJhMGtEb2JtUWJhZ0swSEh1dTJvcDFWVjVxLVZZUWhRZlJSOGhfdWJnV3RrQ2JkLUNTM0lNYmJvaHpRZ1pOYzhLSVcyazQ?oc=5",
    "source": "Storyboard18",
-   "date": "2026-12-05T11:31:01+00:00"
+   "date": "2026-12-06T10:31:01+00:00"
   },
   {
-   "title": "'Settle indoors': Nirmala Sitharaman urges Tata Group to resolve dispute, warns of brand damage",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYldPdnFSS3k1WDNGN3BRRW56ZzZmZzZ6Y3ZTdG01cnBPeGpqRlU5b05OMU0zbm0xZU1DcGV1RnhfLVdENF9ZLWFPa2JzcTUtY0ZNZ25mTEFXRzBKUVgzVEg5MkZhZkUtd29Hb29WcGZhclkwdXdFRUdtbG1ITWVMTkliZ0szdkNlUnQtN3l0OURQTThiUUZaVkhFMzdKQTkyVWdqOEhYdVZhSXkzeFNvaG1TQnFpTTBBSGpEWUxiVk1OMG11d25lTDFBUVE3el9lYzVFMVVFcmE2bENCRUNZVTBn0gHiAUFVX3lxTFBiV092cVJLeTVYM0Y3cFFFbnpnNmZnNnpjdlN0bTVycE94ampGVTlvTk4xTTNubTFlTUNwZXVGeF8tV0Q0X1ktYU9rYnNxNS1jRk1nbmZMQVdHMEpRWDNUSDkyRmFmRS13b0dvb1ZwZmFyWTB1d0VFR21sbUhNZUxOSWJnSzN2Q2VSdC03eXQ5RFBNOGJRRlpWSEUzN0pBOTJVZ2o4SFh1VmFJeTN4U29obVNCcWlNMEFIakRZTGJWTU4wbXV3bmVMMUFRUTd6X2VjNUUxVUVyYTZsQ0JFQ1lVMGc?oc=5",
+   "title": "Meta removes over 1.5 million teen accounts after Australia social media ban",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdllaMUFZdGpxZ3MzbG9zVjdFejBqY0FoUFY4Z3JLMmJtMXlMOU1KcGJKV2RhRVdYOERuMldfRG55UTBjZ09TVWgxY2ZjYmV2cmRUQmlHYk85RG5lbXB3U2xsMmVCaWhiWjZ5ZmgtbGhXM2loQzJQSXgyZTAwRWxWdWQwSXg0aG0xNVhSemZiR2dGaVZZSk1FTm1OOWVhQjJubDRfMVFzV0ExOWtubjNKYVFsYm5KNDFUUE5pVkJROEF5VENSOGZBSktzOGVOMnPSAc8BQVVfeXFMTnZZWjFBWXRqcWdzM2xvc1Y3RXowamNBaFBWOGdySzJibTF5TDlNSnBiSldkYUVXWDhEbjJXX0RueVEwY2dPU1VoMWNmY2JldnJkVEJpR2JPOURuZW1wd1NsbDJlQmloYlo2eWZoLWxoVzNpaEMyUEl4MmUwMEVsVnVkMEl4NGhtMTVYUnpmYkdnRmlWWUpNRU5tTjllYUIybmw0XzFRc1dBMTlrbm4zSmFRbGJuSjQxVFBOaVZCUThBeVRDUjhmQUpLczhlTjJz?oc=5",
    "source": "Storyboard18",
-   "date": "2026-12-05T10:49:01+00:00"
+   "date": "2026-12-06T10:01:02+00:00"
   },
   {
-   "title": "Salman Khan Films moves SC against Punjab, Haryana HC order on Maatrubhumi's Madirapan song",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOd3d2QWxmSXZ3TGFXSklSLU9ZWkxLczZiV1pPQzF2RTQ3WS14MGJ0alpDNEJxcjE0VkxnWjRCS1FVUTgyRlV1Ymd6RC1XUTZsMkp4VHNmWHdUaENQSnhrYU1fbm83LTdEcGktWWtJOHR0b2h2bDU5WmhCejg1Zl9nRzJXVWxJeUxZdUxWNnpjVDZOel9US3llaUhjSzdLSVBPSmNuQVNqa1NrUWZtaF8zNG9zTkdHbHpydXEzNjNIZlM1TjJySFVaQ1pvNVU3LXZHQnQydXZzM0JOLU5ESnRTOGlDT3Z1RWJIdi15ZFd30gHuAUFVX3lxTE53d3ZBbGZJdndMYVdKSVItT1laTEtzNmJXWk9DMXZFNDdZLXgwYnRqWkM0QnFyMTRWTGdaNEJLUVVRODJGVXViZ3pELVdRNmwySnhUc2ZYd1RoQ1BKeGthTV9ubzctN0RwaS1Za0k4dHRvaHZsNTlaaEJ6ODVmX2dHMldVbEl5TFl1TFY2emNUNk56X1RLeWVpSGNLN0tJUE9KY25BU2prU2tRZm1oXzM0b3NOR0dsenJ1cTM2M0hmUzVOMnJIVVpDWm81VTctdkdCdDJ1dnMzQk4tTkRKdFM4aUNPdnVFYkh2LXlkV3c?oc=5",
+   "title": "Anand Mahindra says India’s first traffic-light-free city is Rajasthan’s underrated travel gem; why he wan",
+   "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQWXJRN0FjM2dLR1VNN2JILUo1VEdBVF9WalFBTU50aEF3dnhrTFhsQnR5ODFXLURjOG5naVZFSm1uNVNtRDFhUFNNcHVSc1RMY1g4a1Q2NmVkQ3FXVjdoU21HajJIVWVXNjVjYy1ZX0gzbXNQaE5mRzljUUk2YjZvbmxZOXdHckZMUTh2MkFmN0lqa0NPT1lwTzM2bnJrVGE0UnNFem0zUlB0ZWZyWUZtLVRUMTIwYmxyQ3hQWUo3VEdoeVJGWXpfbVN4OW5DZnBac3c4ZHNNaU1EMGZsM1RhU2ZXb2FDenkwZnlSWktHbG1TTVV3aWZZM1lrd3VFTEs4YVdqWU5OdGlGSFNiM1cwczdVemFTVlVQQ2s3VGV4RmNKQ2xrSm05aGJ6SkMyVTBqSl9CZWoxNlpzd011X3lReXg3blJyQU5ZYUww0gHQAkFVX3lxTE1NWWZQWVRJc0pjWTNFR1RqTm1SelRSQjRxemtFWlhDY2F0NVZLZF9ub0tQZGhwWVZ2QjJsRXZVdXFJZ1UxUzNuXzF0cmluclRvWjFZWkNWdTFVN1VHNWttUEFHUlExRVVVczJ0SHZjekVwNnhQVG1VU1F0YUQ5V3ExcFZNaTNBRzdWRjg2QUpKRWpqR2ZvNVdHX1pxbFBEN3NHQ05TUWNrdkRjSVJFTjZscXNLMFFrQTRaVEpaeXU0VUE2eEViUmswUWgzVVFZZ1pUb3ZXUlhHSnNZTjJORUdyNWZWMmhuSVBKemF0S00wVFAtdkRjWEgtSk1LWW50M1hkZlBNRDN0eU1EaGd5TU5KQzNsU0xGLU5HV1pHaXg5SUxabHU0YkpLVVIwV2ZlUWcwZDJnNTRuMFBUSW5IYUVRQWFwU0NKdFY1NTc3aGNoZw?oc=5",
+   "source": "The Economic Times",
+   "date": "2026-12-06T09:42:49+00:00"
+  },
+  {
+   "title": "PM Modi shares Spotify-style Wrapped for India 2026: Here's a look at key achievements",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeXRGdEhDZnB3ZW5vZG9zcFBsZ0hfSi13bThJVDBkb0FtSEc4QkxJb1Z5NjR4cmhDTDY1ejZpVGZUN0lSQXdUS1Z2enFEX0E2d1BLeHAwZU1YV1p3OXZlOElMVmdBcjVEZG52aGQ3LWtXWmVsNWk5N2VLa29ReDdvRlcwUkZrR2FZYnVadHhwRndtOE5ma2FsaG5KcVRmU1V1TmsweTdGYWVVX3RCZHRVNmRvS182MHZPbW95aUJQYjctbUhUZ0VwVXFJakVucElUYnhR0gHTAUFVX3lxTE95dEZ0SENmcHdlbm9kb3NwUGxnSF9KLXdtOElUMGRvQW1IRzhCTElvVnk2NHhyaENMNjV6NmlUZlQ3SVJBd1RLVnZ6cURfQTZ3UEt4cDBlTVhXWnc5dmU4SUxWZ0FyNURkbnZoZDcta1daZWw1aTk3ZUtrb1F4N29GVzBSRmtHYVlidVp0eHBGd204TmZrYWxobkpxVGZTVXVOazB5N0ZhZVVfdEJkdFU2ZG9LXzYwdk9tb3lpQlBiNy1tSFRnRXBVcUlqRW5wSVRieFE?oc=5",
    "source": "Storyboard18",
-   "date": "2026-12-05T08:31:01+00:00"
+   "date": "2026-12-06T09:33:26+00:00"
   },
   {
-   "title": "Thoise airport set to begin commercial flights",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOLWVzbnZBTXBhT2x5TndGcDNVYmFWd2dmNjBEUzRud1ZBVmEyUUp1VkhrY3FkOWVLTlpYMDBKYUJUVk5mdld0TXdOY0tFZ09GbW1VQ2dMQkxreVRwOFVFYmN5Nm4zM1EtVFVNQno4Sk5iekxyRmFVd2hESnZ1ODFrQ3g0MGpRWjRyVG8zMFMwYlQ2Zw?oc=5",
-   "source": "TravelBiz Monitor",
-   "date": "2026-12-05T08:09:56+00:00"
-  },
-  {
-   "title": "India begins preparations for WTTC Global Summit 2027",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSE9QN21VMHdialg1M050RmdaX0F5czY2bkNSai04UjRPRGFseDVteTNQVmR1RjhjYkw4UGQ2YVpoWkRLbldoQkVmaEl3ckxxQ2huUExMNkR5MHFLMXNZQktWTjY0ck5SN1BSLTg0QkFQeTdaREhDZjFDOVU5ZlFJM05WeVJOUS1IR004bF9MLUFneDk4WTdoVTdraw?oc=5",
-   "source": "TravelBiz Monitor",
-   "date": "2026-12-05T08:08:16+00:00"
-  },
-  {
-   "title": "Google, Mozilla move to phase out widely used encryption standard after NSA warning",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPd2xMalNwVS10ZnJlakRKckNGVmJaMWtFdmlNQkY1R1gzdm1BQ1N1aUNZekRaQjZub1B5Z3lZRXV4TUJjb1g1bGF1MncwSVJ1by1ORmp0S2ZMdXhpYS15cnBBLUxJSnI2VlZnSkRudmxWOFFXWDBtTkVzRXZtMXU2TV9qemxUUVdnY1JVRjRsS1k1SVZLLVExN2E4V0JnUUlPUUFQeFZETTdQb2ZMeEV5Qk8tOGNuVmZkUHlMTTFicmV1WDdWUmFDN1FQUmV3cmvSAc8BQVVfeXFMT3dsTGpTcFUtdGZyZWpESnJDRlZiWjFrRXZpTUJGNUdYM3ZtQUNTdWlDWXpEWkI2bm9QeWd5WUV1eE1CY29YNWxhdTJ3MElSdW8tTkZqdEtmTHV4aWEteXJwQS1MSUpyNlZWZ0pEbnZsVjhRV1gwbU5Fc0V2bTF1Nk1fanpsVFFXZ2NSVUY0bEtZNUlWSy1RMTdhOFdCZ1FJT1FBUHhWRE03UG9mTHhFeUJPLThjblZmZFB5TE0xYnJldVg3VlJhQzdRUFJld3Jr?oc=5",
+   "title": "Nikhil Kamath wanted to build a startup city near Goa. Here's why he abandoned the plan",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNOTQySnhjSjlTXzhma1BEVUlFYk1zSkV4UXl5VncwaVU0TDRLVFhSSmdRbFhndmxaSW1IVjVNUTNWaTJLemFnRnpUTWpxdzJScnFvcDVTV3NHUThuZFcxNU5BNWlRU0JucVo5WldOY0MxdDE3dGlIRVdMTjBrS0YyYUR0TlBhdEtobUVmX1YtMDgyb1ZsVEV3YVlKZEFGaG1zc1QtUDB1ZVM1akxaTzlIYXRMSnNQdzlLZ0xXSFRJMm5xX1VaZkY2djIyMUFDYWJJdGkxeDZUQnEyRVA3ajE1MWRB0gHiAUFVX3lxTE05NDJKeGNKOVNfOGZrUERVSUViTXNKRXhReXlWdzBpVTRMNEtUWFJKZ1FsWGd2bFpJbUhWNU1RM1ZpMkt6YWdGelRNanF3MlJycW9wNVNXc0dROG5kVzE1TkE1aVFTQm5xWjlaV05jQzF0MTd0aUhFV0xOMGtLRjJhRHROUGF0S2htRWZfVi0wODJvVmxURXdhWUpkQUZobXNzVC1QMHVlUzVqTFpPOUhhdExKc1B3OUtnTFdIVEkybnFfVVpmRjZ2MjIxQUNhYkl0aTF4NlRCcTJFUDdqMTUxZEE?oc=5",
    "source": "Storyboard18",
-   "date": "2026-12-05T08:01:01+00:00"
+   "date": "2026-12-06T09:01:01+00:00"
   },
   {
-   "title": "A Telugu blockbuster",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcTJlUUdXWVlTRXA4Sk01WUhreC1SX0pGZkZ4OE9PcnVFaHF4b0h0cHpZaWJ6aGNUUzc1WWFwUTM1cEtaVE1RQjFJRnQ4dXRCVExmR1Z6ak5fLVBlb2RucmpQTDFZNlVTUHpwTkQ1VVRzMGM1MWxoYUtPVHo2U0pZNlh0b9IBgwFBVV95cUxPcTJlUUdXWVlTRXA4Sk01WUhreC1SX0pGZkZ4OE9PcnVFaHF4b0h0cHpZaWJ6aGNUUzc1WWFwUTM1cEtaVE1RQjFJRnQ4dXRCVExmR1Z6ak5fLVBlb2RucmpQTDFZNlVTUHpwTkQ1VVRzMGM1MWxoYUtPVHo2U0pZNlh0bw?oc=5",
-   "source": "Storyboard18",
-   "date": "2026-12-05T07:31:01+00:00"
+   "title": "How India’s biennale boom is changing travel trends",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcXBUMnlEMXVxazhoNFdlS1B6SlpyOVpuQmlkVUY2Z1FiNlFKSVhjWnZFMHFvMDBmSlRlbllwaW5VbXo2aGkzX3Fyclh5SlljWE1ZQWpITEs4bjJqU1hqOEJYY1FuU3V1R2FNOTExNDI4emREMVZxb0k0OE9SUDhHZ3dfM0RoU211MUEwc3dQRXVLYVFWN08wLTNCdGM?oc=5",
+   "source": "News Karnataka",
+   "date": "2026-12-06T08:35:22+00:00"
   },
   {
-   "title": "Virat Khullar elevated to Vice President of Marketing, PR & CSR at Hyundai Motor Company",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdDdILU9BSFNHOG4tZ0Vzamw2TjUtV2Y0eEF5NTFkNDdfTTAzSDd0TVFnWmVKcElrYmp5REhZZk1kVlowQmZRMVUyTkZzZGFDeDg4blNCTlFjMmhXMGRrTFlLSTRUYzhpWU9qSDJ2QnBGeHZyR0RHNUlfQjBBWFFnaUkydXEzNUNGSEQwRGFTM200VXFHTGhCUGZlZnNrdjd6Rk9rVTJsR2RJZzJjR2R0MUdDcHNYZnJyUVpieGtuM2ZEN2N3WDBzMy1uMXh2OVFzUV9CbUswLXkyUdIB2gFBVV95cUxPdDdILU9BSFNHOG4tZ0Vzamw2TjUtV2Y0eEF5NTFkNDdfTTAzSDd0TVFnWmVKcElrYmp5REhZZk1kVlowQmZRMVUyTkZzZGFDeDg4blNCTlFjMmhXMGRrTFlLSTRUYzhpWU9qSDJ2QnBGeHZyR0RHNUlfQjBBWFFnaUkydXEzNUNGSEQwRGFTM200VXFHTGhCUGZlZnNrdjd6Rk9rVTJsR2RJZzJjR2R0MUdDcHNYZnJyUVpieGtuM2ZEN2N3WDBzMy1uMXh2OVFzUV9CbUswLXkyUQ?oc=5",
+   "title": "'Netflix does not need everything to be a blockbuster': Co-founder Marc Randolph explains content strategy",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNbXZOMHJacFQ2a0RmSDEwWlFxM05iYzFGVU45dFF2U3kzOXZvejBYQnI1N0pyMkt0ZVY0Wm9Cdl95d0NXNkhfQ1lNZkhPOFNGNWpMMkFrVG5HOE93MXExTEhoaGVEeHBiSzRDd1VTcUljb3ljVU5WUEhSOUFrUWtMSXVsZHppdWR4STRvV0JDZlVOWHBRci1pS0Q5anVoa0hDSV9ONVFFZFVqS0w1SFlKbk1fSGcxOFpFLTl4SEU5Qy1qNEVIeDZxWWFIbXk3bnNvdlNXNHp1ajVXUE1rb1U2MlBPQWMzUXdYUHctM2lGOUVVZ9IB8gFBVV95cUxNbXZOMHJacFQ2a0RmSDEwWlFxM05iYzFGVU45dFF2U3kzOXZvejBYQnI1N0pyMkt0ZVY0Wm9Cdl95d0NXNkhfQ1lNZkhPOFNGNWpMMkFrVG5HOE93MXExTEhoaGVEeHBiSzRDd1VTcUljb3ljVU5WUEhSOUFrUWtMSXVsZHppdWR4STRvV0JDZlVOWHBRci1pS0Q5anVoa0hDSV9ONVFFZFVqS0w1SFlKbk1fSGcxOFpFLTl4SEU5Qy1qNEVIeDZxWWFIbXk3bnNvdlNXNHp1ajVXUE1rb1U2MlBPQWMzUXdYUHctM2lGOUVVZw?oc=5",
    "source": "Storyboard18",
-   "date": "2026-12-05T06:50:04+00:00"
+   "date": "2026-12-06T08:31:02+00:00"
+  },
+  {
+   "title": "Reliance Consumer Products expands Brylcreem into men's grooming",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOS0t0aDhKT0xLbDBDb2hwcnJyTUcybGpmT3ZQX1RGUG5TMVBrRkFILVVybHB4UkJza19FZlJveWhFSFJTNkZmY3FORjVKRld0X1Z2YU4tLWgwLW4zY3dvNFBUdVF1X3pnQUpOOE56TE0wbm1JX2s0QWtjUnNSbmh4X25fd3MtaVRaRnFad1FvWFdmbzF3dnB2YVBzUjFGNmNYcGdwWEJqR3pFVWlTUmYtMkItM1BBYVVlcks1LWNhWXnSAcABQVVfeXFMTktLdGg4Sk9MS2wwQ29ocHJyck1HMmxqZk92UF9URlBuUzFQa0ZBSC1VcmxweFJCc2tfRWZSb3loRUhSUzZGZmNxTkY1SkZXdF9WdmFOLS1oMC1uM2N3bzRQVHVRdV96Z0FKTjhOekxNMG5tSV9rNEFrY1JzUm5oeF9uX3dzLWlUWkZxWndRb1hXZm8xd3ZwdmFQc1IxRjZjWHBncFhCakd6RVVpU1JmLTJCLTNQQWFVZXJLNS1jYVl5?oc=5",
+   "source": "Storyboard18",
+   "date": "2026-12-06T07:31:02+00:00"
+  },
+  {
+   "title": "Indian vlogger suspects Ukrainian man of shaming India, gets a reality check",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbDdRcDg5cTBYQzZIN0RpQlAyWm5mbzQ4eEhzbFRuWnI4YzdVWE5uWVB4cG1yU2xHUzBCdThKbzBoUlVUNFY4TUlDRUxFWS1BeW1GMkVkTkJ3TzI4aTlaVjhDSFdQd0pCeXllTDlyejY0QkowZFBFX1lGNEI0Yml6Wl9MRnRaWXJDUjdZZGw5M3NuSGJMUjNMeTBSekpnMy1QYXZBZEhDZlJ6RjNtTV84MkUzWm1ZS01JaEp3M2NkekJfclpKYTVlTU9xS3NDWEZXeTJfcWd5WWpjYUdJ0gHcAUFVX3lxTE1sN1FwODlxMFhDNkg3RGlCUDJabmZvNDh4SHNsVG5acjhjN1VYTm5ZUHhwbXJTbEdTMEJ1OEpvMGhSVVQ0VjhNSUNFTEVZLUF5bUYyRWROQndPMjhpOVpWOENIV1B3SkJ5eWVMOXJ6NjRCSjBkUEVfWUY0QjRiaXpaX0xGdFpZckNSN1lkbDkzc25IYkxSM0x5MFJ6SmczLVBhdkFkSENmUnpGM21NXzgyRTNabVlLTUloSnczY2R6Ql9yWkphNWVNT3FLc0NYRld5Ml9xZ3lZamNhR0k?oc=5",
+   "source": "India Today",
+   "date": "2026-12-06T07:25:43+00:00"
+  },
+  {
+   "title": "Mumbai gets India's first electric hydrofoil water taxi; Gateway of India to Navi Mumbai airport in just 2",
+   "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPNm9IdExlNFlDSWdQMFBxdDdXU1d1dTA1YUlaQmp3N2lrcnBBMjdWcDlnOGVPbFI4RjdQckNkdnl6MW9VanNrbHN1cnpsWTl2aVlWZHliVXI0N3J6dlpfY3ZzSkV1MW40ZTJ3bmNCTE93TWp5RHViMTdZMDZjR2xzYkJzeDVOaXM4N0xIdVlzQVdsUUlDMWUxVWVoLU1lMVI4d2RoSVhMaEZuMGk1N3BLb1IyTVUtaXZqNlhESFpOTklYLUxJRmdKVzhvMnRRSzd0Z2oxbzNsc0wtRHNoQXpPQlp3cGRlRWl1NEthRmJJbmhHejBmRlhPUmNZbFpjcnBvNVBEU1VaNDJyTEwtdWpXNFliX1U1cHExMkc3NzNrbnBWQXpwZEZJQ19jampNYmx2bjQzVVZDelFNZkFPOV81c1YwczJLTDl0czhnU2dTVHFzbFdQTWhqZVFpWdIB4AJBVV95cUxQMFo1RXVScWVmU0J0LUVFS1ZSbkhMZFVYQUxDcE9pbjFQcWdKRjdHWUFmeU1SOFZxLTRxTEZxTFF3MkZ2M1Z2ZTZ6SWJBTlVWOGUyaHJCQVhXZFZ4RjlhMXVjUlVlOHRTR1RWTkoyMVRqUHRQWlF6cXB6OTlDb1A4Qlo5My1xdDVZMXFRbUl2akVQcUhFcXNQN3BJNTR3eVE4R3dMNlU0aUlvR1JfSDhfWEV3MUtXTFhkSmFta1QzNlRVS1BNOWd5aFdRN0Q3RHVJV095b2dwaE43aGdSZEtYN0hNTGNSY1BvcUU0aXhQR2RxdEtDQ0JDRV9CcWNaS2FKNUFqR2VSeVhlUEJYdWRlMkpBVGVpNVBWT1ktZUZwbVA4bmt2MDg0dUpFczlnUm5mYXdrR1ZKSVRSNWoydjN4Mk5NazFEdDE5X3lNWk13M1hZUzJxaVBWVXlWQUdxQXly?oc=5",
+   "source": "The Economic Times",
+   "date": "2026-12-06T06:44:25+00:00"
   }
  ],
  "know": [
+  {
+   "title": "December 2026 Visa Bulletin: Dates, What Moved & How to File",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PTThqdk13czFjMUFDZ2txYk9oVnFoelBnZ0ZUOUk5c2JGa2lsV0Q5aDdydXh5NnpCU3VjbU1oNTctVnVKY1RYWUExVnlmN0ZncjJjX0h4QlFtTEp1VGh3UTFlaXpPREpyTkR6TWVXRDRyU2xpMFE4VkpXUDI3UQ?oc=5",
+   "source": "immigration-analytics.com",
+   "date": "2026-12-06T11:21:36+00:00"
+  },
+  {
+   "title": "India to reallocate SpiceJet’s 11 daily Dubai flight slots to other airlines",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNME9pZGtvNlgwaDh3ZUhOU0hKY2NaNmpvcGVSaWJwWG1hSFBUTkhLTlpDUGdFNkQtZnlxeVJEX0tjVFdWYjRBUjZ1SVdwd3VUYUt2ZlI0b1NiaUFkejdtaTl4QjRjSjNfN25iQTNwaEZKQXdibVFHWThqUklKc1lpelBEU0JQbGVJNjJZZFgtbGFfbnRmTldTemU4VjBvdGVVY2hUem8tdlA2QXV0bzRfSkRUYXdmQl8zUEIwdUhrY3A1VmptRnZEcXd3UlZPRkVSa1dpRUFn0gHbAUFVX3lxTE5vVlM2dzdhRkVNTDRCVHdnYUlXcU1IOVctUUswWnJ2NWVXOFVUckwwUjA5TVNXaUJocmxGNmh1MHN6eUJrU2JLS0xRUUMtS3k2aWRUaEpsRVlldmFKREp2OGZYWlc4czZQZ0IxXzBCcFZNZXdNUjNNRnFvTjJZbnZ2eTdVcjVlZ2lQM1FUS2tMcHQ5M2M1cTRyZlZZTEpaVTBwcWdpTzZSQ3BXdWpLdUZ5UmNibV9vNlVwZWtCQlRmUDlzeWtmazV6SG01V2l0WU5LckhkS3lfTmkxNA?oc=5",
+   "source": "The Economic Times",
+   "date": "2026-12-06T08:28:01+00:00"
+  },
+  {
+   "title": "Morocco and Egypt e-visas: Nigerians not on either list",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ2dUaHVycDh1Z3Q1V1JESW5KODg4OGJWMGRkVDUyQ04tYlFWRUtOWWd4allZWUZzR2NmV29IblRnWm5yY0RsUXYyUXpsUGo0RGhac2lJbkdjT0ZBSjJVcmRaOFNicTE1a2cwSUtkdEdFSk9zal9mcmFMTDlXXzJvajE2OGJHZVRtbmppalh5U29QR3ZzbjlxN1M1dGs1T1ZMVEtRUlNB?oc=5",
+   "source": "TheRadar",
+   "date": "2026-12-06T06:40:01+00:00"
+  },
+  {
+   "title": "US premium processing rule clears White House review; timelines may change",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQOURsSGlSLU9XUUl2dU5WVE5YWUJLWklQdFdTQVc3aGZCU1g3LVpiQngzTk9RSHVwSVZFRkhkdXJSZXBfanVhRzNvYm5IM3VXbzRqMGRYTkhpQkw3S290d25pYzJJRkEwakpUYzJiM1J2MGI3OTg0aV9ZVk4yR3NvVkczM2IwUEgzS3NVWDBjRlhsclZReXRvR1JPTmpHOEc2ZVg2bkIyUVlHTUxCdkotTkd3R2VtWVVDd0F1RE5TbEtaV3NzTHFWbEZwalRHOGYzVFFmOE5TZjNtTURaeFBMNkg2S0LSAeQBQVVfeXFMUDlEbEhpUi1PV1FJdnVOVlROWFlCS1pJUHRXU0FXN2hmQlNYNy1aYkJ4M05PUUh1cElWRUZIZHVyUmVwX2p1YUczb2JuSDN1V280ajBkWE5IaUJMN0tvdHduaWMySUZBMGpKVGMyYjNSdjBiNzk4NGlfWVZOMkdzb1ZHMzNiMFBIM0tzVVgwY0ZYbHJWUXl0b0dST05qRzhHNmVYNm5CMlFZR01MQnZKLU5Hd0dlbVlVQ3dBdUROU2xLWldzc0xxVmxGcGpURzhmM1RRZjhOU2YzbU1EWnhQTDZINktC?oc=5",
+   "source": "The Economic Times",
+   "date": "2026-12-06T06:32:00+00:00"
+  },
+  {
+   "title": "Australia announces new student visa restrictions on applications and transfers",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdi1wd3IxLVJzUnNyaGhMUjd5dTdGY2ZkdG5sU2c1dE1XZTRfWVV4bHFkZjdoWXhaVEhkekxUMU56MzVWTEdxcVQ4cGxQMUNsNnYwNXdQQW5QNEw0RWlnN2VDU25LSGk0Mmg4cy10czFxaHNvWGZIOEVDUktvNXNqdTdjUG1wcG5hQnN2ajhNX2FoeUQzRExhRTFtd3lPOUYyODdtbHRXNlQxUnZYV2xLN3Y1OXhLNVZXamItVXd1ZzRzTXc0QmRLcU5NSFRLQmdGcjN0TU83NnVRSjDSAeABQVVfeXFMTUVGdmFudE1CNFlNNEhBcUtOR0d0WXZYN1pqdWZFUm02QjlhT3p5aGdyY1NNa2g3VkktZXdiOEJkblR0VmI5UEU4QXc3b3NvZFpfMjJPVDhRS0xaYXAwWWdGbGZvNnVfcGJwcmt2RVZ4RzRVLWxhTlhFVW5yQ2ZhdzlhT3FFTUN2akF0SlJZQ0JvZUVPQ3lDb0lyVERzZThnTmZ4ajhzVlRWUG5nUWFkUkpZQzYySTgzYnlxY3hvbHl6bi1uWGxyZG9aeG1jTWJuZnI2aURCU2RhN3Z4WUNnUnc?oc=5",
+   "source": "The Economic Times",
+   "date": "2026-12-06T06:20:22+00:00"
+  },
+  {
+   "title": "India waives the 30-day e-visa fee for Vietnamese visitors.",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4xVjVLQzJQaEpLd3BCZUJHSUR6bnNlVWpsd3lSSlRQTnI5MkdGNDM5TnRFMEtjTFZfNldrUDZVbVZ3cTdYRnZZSDRIUFhIMmtFOG8xTUpGZUJtdXlkVW8xSDBIRGFGcDh6OVVacHVqSWxpTzduTjJ0RERsblV0QQ?oc=5",
+   "source": "Vietnam.vn",
+   "date": "2026-12-06T06:16:22+00:00"
+  },
+  {
+   "title": "Vietnamese tourists traveling to India are granted a 30-day e-visa exemption.",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaWJ2UFo1a2tvLTJDaVdPNEVFOHVKQWh3VTl6V1A2Y3JWdW1STmtjcVlqd1BqN1cxLXJYX3VKcnRMWlNnYnRZRkJoVzJHRlNMUkJfT0I5clVubXV1Rl9nZnBicGhtSHQ3Nm14RllpT2kzZS1ZOWJkbWxYTkp1ZnVWT3Y2YV9CcHg2U0t2TXh6TmN5b3M?oc=5",
+   "source": "Vietnam.vn",
+   "date": "2026-12-06T03:14:28+00:00"
+  },
   {
    "title": "Indian tourist griping about M’sian visa need told to “please go S’pore” after threatening boycott",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdzE5a3hnVWV6eVdwTTlNbTdBRWlSTmZVYS1iTGFmcDhwSERzNE4zUGRqWlBWZVNjSTJIS1o2SVE3WGZycEw5WDd2bm5UNHVkMXc1UXo0ckM3cVktQlhaSk9XWEdjOFJNSHBTaG5HTXl6VDd2RjJwNTVsY0NVVnExUUxnNFcyb1VwaVNkVWtGTVoyM3dDMDc5SHNycU5HZmFsejBwY1Jjb1F2U3hSbUEtSVhUUlFPQ0tqalJsNWtacVVlXzVyLTZ3?oc=5",
@@ -104,51 +146,69 @@
    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVVBUUUJnSXcyM1VxSlA1d0dtLXVIYUhfV3AtTzZfZW9ZZF9LVmY1ekhNYlZOTnczbWZPLXlWU1R4cV9JdXNWeVgxNU5RaklEc0xtYnd1MzdqbWZFU2JMOGRsZnBVZGFSMlNxT1haZVp3N2Y5a3ppNXJ0STdpblZTakdiSGx5MzV4Q05tZHFpTlp2V3R0QWZJalhmTlB3YmhqbmhpelZud2o2WUo0WTJZNDRfNUktU0dVUzJETFVKNEZ1ZThHb1pMaVBVNUg3NmtuTmVKZlMyUjZQVEJVZGNEWGVsN2TSAeoBQVVfeXFMT3JYR2lCWHZTenVDdUNKaWUxNlVCVy1DX19qR2xpd3ZVLVFwYWtkekJDOEp3blEtRG1CZ3NLcVgzUFR0YUNXdzY0N0RhTU9HeE1XLXM3Zno0ZVY2Z2lqSC1WZmctLWprb004dkFoSVFibUduX1FpamFSQk13NFltNTU0SEZldXpEQWNHcFgyc0hQRDFWVm93S05WcUtZLTJTTEE0Ym9OMWxfMXA1WlFxX3BmcTRkRjB0N01qRHpRQmJpRGRLNkY3MkZmclJZc3lwbl9Wd1N1d1l5ZVFaVDdVUlB0RDRQU3pvZWh3?oc=5",
    "source": "Hindustan Times",
    "date": "2026-12-05T16:08:34+00:00"
-  },
-  {
-   "title": "Goa’s Tourism Makeover: From Visa-On-Arrival To QR-Code Taxis, CM Sawant Reveals Big Plan",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zOEVfeUotYXZWYjVrSks2MWd3Vm1tRXFfNVdISzExZVRFV2hHWGdxNjVOY0Q4YUoyc1ZwbEc2RF85ckRyR1BNREdlbXRlUDhFSXRv?oc=5",
-   "source": "شبكة تواصل الإخبارية",
-   "date": "2026-12-05T09:54:54+00:00"
-  },
-  {
-   "title": "Dubai prepares operational, traffic plans for over 200,000 GITEX Global 2026 visitors",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOT2FyQ3R5bE1iRllKby1tX0w4OXVWVlZFSG9qUk1NQnpuN1c4Qm1CU2RhSG1wdXFSWDhHMFRvSXV0OFVpUkx3aHBmMXdubVdIY2ZMOWlyczFlRmRrZmd4a2NCUkdfWUpnMTNFSzhOOFNZT1hvNHJGd1dfQXlnUXVLc3ZMdmR4blJUX2RJMUJKSVNEVHFVdS1MblZXUEVoenpJYVRSRWppTGhhcnJIaS1EUEh6Um5SMjhVQ0t6eNIB1wFBVV95cUxPN2NHM0hSYTlYSlVSalhNM0Jfdk5LLUFEN1pkemQ0QzJvUG1heUtsczlJMVJKM3pzN0NNZms0NlowYmZFSGZKeDV4ei1HRU03YnVNRG9ENDY0QTlwNDdZb3hBemowTmxrQkV2MS05bHBTVlhCelRCVUN6dnB5M0lyd3pEbUVJSnRodkU2ZDJxbnphbDRJeE1YWHRZcnVrYk5vemlWcDE0aFpfRjh0S3d4TnpkZkdWanFPbWVPZXhPcjRqd3RMSU9kbWZPZnlYaFI0aG5UZTg4NA?oc=5",
-   "source": "Emirates 24|7",
-   "date": "2026-12-05T09:36:00+00:00"
-  },
-  {
-   "title": "India visa for Nigerians: no e-Visa, ₦819,200 fee",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOFIxUGFsQ0ZMNWhUd1lJOEdLMlhTV3U5QkVtamNoeEcyZWhSbXltM2FjdEsyWGtCeDB3OENvT3ppLUlhRjBJNlBTTHRNZkNjN1hWR3RWSXhZcGpiSmstaFdNdTBqNnVYU245Q2FvZEhBbzJ3aHJTZW5VVnpLc0hxdFB4bTRhTVhaT0p6dzBrQVVhZU9OTEhyNE9rcllFUmVnYXNUeDJjb0lPeHFmV2RTakozeVhlMmtHWG8wbW5B?oc=5",
-   "source": "TheRadar",
-   "date": "2026-12-05T09:20:01+00:00"
-  },
-  {
-   "title": "Australia changes Working Holiday visa rules, increases work requirement to 120 days | World News",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObElWQUpIc245WFZ5QnZLdWsyWlJOc1pjWjRaT0s4SE5tV3dGazNsYWRQQUk4QmxLdXNUSVFoVHp3TTR0aERZQUZxSjlENTltdDVxdkd2bENmX0Z5cWdmWHg3UlVEaVNpWDAtT2o3YXRyRDh4QjFQV1BrdVdkR21nWG0wbjhVRDEybXdpbGlpWTY4V1ZjeUo5ejRSRzFYYUVEU0xhdlpWWTRyVURJZ3lQTGtLSnBmV3d0aWJsMjR1WEZEZ0xQa2w4VmJyTGQ2Ym8yRmxMdld6Q3Nsc3N2SWUyS2VBSXVuT2Q4M2ZSdVZ0U1XSAfYBQVVfeXFMTlRERXZqUldfckltcGVtNXo4cnlQYWlRa21wNjBOTERVanlDWmJQRDVwZlhqYWZaYl94MUw3X3l5anhERWtxNjdPcmg1MTZCMU10cmxyb1Jrc1ZVY3dWaERKV3BwTzlSbF8yLUZDUkpKcjV4andPUnpvblBKTURQd0VwOWJkYk40U3ZEX2ItNUI2bmtjb2pKQlRNY1FoWWpHNUVuZUVZemVRenBEVlM5OFc1dXA4RVRSc25vMHdQbzAzbVp1cDU0OXAzaEFEdV96ZDI4MzdJa2lKbXJRMkxfaDlhSWFPam81VnMxaXNabkgtdktiU1FR?oc=5",
-   "source": "Hindustan Times",
-   "date": "2026-12-05T08:41:54+00:00"
-  },
-  {
-   "title": "India Offers Free 30-Day Multiple-Entry E-Visas to Citizens of All 11 ASEAN Nations",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQN0FyZjFRTWhFc2d3QjdSMUZxU2Y1T3pQWmtRNHBpZFVsUFFueC04NEFxV1RlelRZSkhPenp0ZnJNN042MVJ1Z2FHSnBuX3JXMGhmTjhTN293QjhrQTFsTTRaekR6SVQ4MkdkaHVnQVIyblFBY0lzOWJ6ZUFMYl9LUkZmUnpIMW5XYWV1WXBKQzF4eGVUNnNfMkx5OUlxajBIdFVKN3laMkdxeHB4QzNoUGt2YVdRT0lsX0o4a0ZHRUJwUGJnRVo2cUpURQ?oc=5",
-   "source": "Dainik Jagran MP CG",
-   "date": "2026-12-05T08:15:29+00:00"
-  },
-  {
-   "title": "Is Qatar’s Visa-on-Arrival Facility Unavailable for Pakistanis?",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQS1NLM1hsVmJCRThpWGVoUHVPR1R2VmI1ckxpRzExMVFsVzhwUzRIcHZ2bGlSMmtsVk5VVFNNZFpyNlU1X0FsLXU5SGdwVTZBSlhWS0d1VkxseXBSb0dYYzBuaHdQcmRtUjBkS25keG5pTi0yVzZqMUt3SE1LV3o3Y2VJNmxqX1NvbTRWY3hXTWY2Z2loUjU0b2V5dDRzd9IBrgNBVV95cUxOU1NWeGJ6eFJ3R2pxWGlrZ3d0aG0zSWk1VWQzSk4wYm5NQWZqbEdrZkt1LXVIUnNYcV9pZ2Myak9zczNUcDZGYjk4bDlRbF9qb2MxVlZlelhNSl95ZlJZaGllUjVwTlRlNzdpbUxYTXVlT1FQYlpSSlNUczJMYkRFcVg0M3hyUEdWa1FUaG9iRE5KSEdFeWQ4Rkg3VWI2bmp5ajVfRmtUTWt1eUg1V1pac0hTRFEwTGVBajAxQ2NiNlJuUm5jUTllVlZKZ25DUllydjBkMzA4eEVwV1FMWmphZVd5ZUdiMXZ0SU5CdzAwbjJGZk82V0N1RVJveXQyOWpySHBSVjNTR1huaXlOV1A3b0EwOC10bXhSVWJGMmpnNHYtSDhKQVRKcTcxMXl2dTliNnNqcldraFZoMndhTFRONFN4cE9TWGxfSGk2MnZic2tINWdQOVp2TV9ocWlzOWxsU3lZeGZIUWttYkxVZFkwVG1JNWtJNks2NHpXaVZFN3lkVVY2ZUpxMGZzbHFUdXpKdF9xTEI4SGsxT0NtNG4zZWxiOGswVndSSWhCNnhn?oc=5",
-   "source": "ProPakistani",
-   "date": "2026-12-05T08:05:55+00:00"
-  },
-  {
-   "title": "Travel Freedom Index 2026: At 133rd Rank, India Passport Opens Access to 108 Visa-Free Countries; Check Full List",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPUEllTDd2STl3X1JjRWNkN1ZHZmdBSkluSU81eHlRUWxVZktuZkNVdWd6TkJPbGl1N3p3ZlhNOUFMbWd5ZE9JTW5tZm1URllrY0R4RVA3OE5pbEJjbmRRbG1iQU5mUUE1TGc0cFpBMWMzS1pUSkVQNFFGR3A0RHA2RWhoT3l0ejUyMmp0bWlzOEZJbGVqZVRmcWxQSlhZenZZZXRYSktqY3NVWldnZURha2ZOSzg1SHh1T2swalppNk96WjFtNmQzczgxNHFIUnhEaFpxMkhXcnlkcDQwYndmdW9ydWlSeUR5NDNyVjd2S1pHRnozTkHSAfYBQVVfeXFMT1BJZUw3dkk5d19SY0VjZDdWR2ZnQUpJbklPNXh5UVFsVWZLbmZDVXVnek5CT2xpdTd6d2ZYTTlBTG1neWRPSU1ubWZtVEZZa2NEeEVQNzhOaWxCY25kUWxtYkFOZlFBNUxnNHBaQTFjM0taVEpFUDRRRkdwNERwNkVoaE95dHo1MjJqdG1pczhGSWxlamVUZnFsUEpYWXp2WWV0WEpLamNzVVpXZ2VEYWtmTks4NUh4dU9rMGpaaTZPeloxbTZkM3M4MTRxSFJ4RGhacTJIV3J5ZHA0MGJ3ZnVvcnVpUnlEeTQzclY3dktaR0Z6M05B?oc=5",
-   "source": "Jagran Josh",
-   "date": "2026-12-05T06:50:32+00:00"
   }
  ],
  "travel": [
+  {
+   "title": "‘India International Travel Mart’ Concludes Successfully In Pune And Hyderabad, Strengthening India’s Travel And Tourism Business Network.",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOdGtzblYtanRzalI0aUJQWmNWRm12VllubjVBLUZtNFNoZ3hOQzY3aDFBY21HV1hfc2FYZlh2YjI3elBXUV8wWW9lVEsxM3M0QkhDNkZPZVZvYkNBTHNBNDFvTHNMM2NheTFnVG5EUFE2VGRPWGdrSlJ3RmVlTnFtSkNGTEtxaVNZUWhxMHBGUmpnaml4MFl0NzNKOHp5NlJDOE1lZFNyd1VNa08wajRzSG1BV2oxaG52Q0RiUzA1ckxZMk5FYUZHSndqVlFqczFyTk9GNEt6VlgxQmdCR0RHbEJJRTRlbzdSTUNPaHlEN0Ffdi1pSUpqU05R?oc=5",
+   "source": "TRIPURA STAR NEWS",
+   "date": "2026-12-06T10:04:03+00:00"
+  },
+  {
+   "title": "Anand Mahindra says India’s first traffic-light-free city is Rajasthan’s underrated travel gem; why he wan",
+   "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQWXJRN0FjM2dLR1VNN2JILUo1VEdBVF9WalFBTU50aEF3dnhrTFhsQnR5ODFXLURjOG5naVZFSm1uNVNtRDFhUFNNcHVSc1RMY1g4a1Q2NmVkQ3FXVjdoU21HajJIVWVXNjVjYy1ZX0gzbXNQaE5mRzljUUk2YjZvbmxZOXdHckZMUTh2MkFmN0lqa0NPT1lwTzM2bnJrVGE0UnNFem0zUlB0ZWZyWUZtLVRUMTIwYmxyQ3hQWUo3VEdoeVJGWXpfbVN4OW5DZnBac3c4ZHNNaU1EMGZsM1RhU2ZXb2FDenkwZnlSWktHbG1TTVV3aWZZM1lrd3VFTEs4YVdqWU5OdGlGSFNiM1cwczdVemFTVlVQQ2s3VGV4RmNKQ2xrSm05aGJ6SkMyVTBqSl9CZWoxNlpzd011X3lReXg3blJyQU5ZYUww0gHQAkFVX3lxTE1NWWZQWVRJc0pjWTNFR1RqTm1SelRSQjRxemtFWlhDY2F0NVZLZF9ub0tQZGhwWVZ2QjJsRXZVdXFJZ1UxUzNuXzF0cmluclRvWjFZWkNWdTFVN1VHNWttUEFHUlExRVVVczJ0SHZjekVwNnhQVG1VU1F0YUQ5V3ExcFZNaTNBRzdWRjg2QUpKRWpqR2ZvNVdHX1pxbFBEN3NHQ05TUWNrdkRjSVJFTjZscXNLMFFrQTRaVEpaeXU0VUE2eEViUmswUWgzVVFZZ1pUb3ZXUlhHSnNZTjJORUdyNWZWMmhuSVBKemF0S00wVFAtdkRjWEgtSk1LWW50M1hkZlBNRDN0eU1EaGd5TU5KQzNsU0xGLU5HV1pHaXg5SUxabHU0YkpLVVIwV2ZlUWcwZDJnNTRuMFBUSW5IYUVRQWFwU0NKdFY1NTc3aGNoZw?oc=5",
+   "source": "The Economic Times",
+   "date": "2026-12-06T09:42:49+00:00"
+  },
+  {
+   "title": "With over 250 exhibitors, IITM concludes Pune, Hyderabad editions",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYWdmWGl3bko1ajlTYzQwaFJCbzZ1cnN4RmNjTlMxOXFiZkdDTTcwbVN5Y2QwYWJnQlFUUkh0LUdLYm5uT05SckZFNlV4N2xHa0xxM2RPczNaY1FSdENHaW1FVnEwczFUX0FIeUxEZDVGSHczMXFSRGNsczkxR1l3azFHeC1lcmpwek1PZVZ0bVdIRVlyVkRTdHdR?oc=5",
+   "source": "Media India Group",
+   "date": "2026-12-06T09:29:33+00:00"
+  },
+  {
+   "title": "Incredible India: Azerbaijani bloggers share experiences, encourage tourism",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZlBoYVg2V08xTTh5Vk1mZHd3UmhYUWhVb2draFVLM0tzLTItSjlpV2p2RndJYWxCNkJaRll3RTJxTF9nOHM5YkVkYlVXV1FCdVBodWpuMFBvMGRlTk80dG1vTUxuaURmUm9rNWtoeFFNRC13NER5MUFZdE9vTmRLcElDZGp0QTZjeERsN1pUT2sxVFFVdXJRQXd0S2tiTGY5?oc=5",
+   "source": "DD News",
+   "date": "2026-12-06T09:14:59+00:00"
+  },
+  {
+   "title": "South Africa targets Indian cricket travellers with ETA initiative and extended holiday experiences",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQQXR5ZE5uZUV1bGludXIwRXlMU1IwQkpRclhzMk1xTzR4TGJwaklIM0t6WDRUZk1DUFdnbnBOLXNyeHd1cGtFa253QVBqdmEzYVMyVmRKeEJrRzZja1lfODZEekYxNWZiVlFQTGt5dGpzS1FmX2VMTlZCdEY2cUxJajJKdERVQ1N0a3VIQTg4Y2YxUXplSmZaNDMzb0lFbWYxQ0ttX3BXT3k5RHdmX2E4cFBVSGpqOGV3YlJkOUo4c2JXaHo3MHB6Z2szMEdVQnFWY1B0WHN5UjRBa3FhNDJRRjROcXNJOS1kVF9qVEQtVWhFUVltWjQxRUtTRnJ0OWJPNDBIaDMxQk_SAY4CQVVfeXFMTmVmQnJ5czZINjRDNlkyVWxqLXVIYW4ydnhKclVaaW9FZC0yMVpPNUhiS3hBcHpjRFNDUGlzZEJ6REI2bFRtcUwyWV9tVjh4UW1iclJUbVFyZG80WG4tRG9XVzhIRVFlVkNtUHdvblV3cktrTkRnNjlkMmN2ekk4eWVxX3d2M3V1a3ZvY2RkbFhNVjB5eUZPRXVxUlA2TVFLZHlxc3JVTjBsbk5ROWpTWFVkNUk1Q2xqNzBETmRjVjJ5eFF1eFNNQm9sR0JwNzhCdUc2OHpfNDNWVTRFRmxQS0lQazFqOElJd1UyX3lROWVpREJicFJqVjc3X0VJRTE4c2F6SUIyTFNCdW9iY1lB?oc=5",
+   "source": "ET TravelWorld",
+   "date": "2026-12-06T09:11:24+00:00"
+  },
+  {
+   "title": "India’s winter getaway: Snowfall draws tourists to Shimla, roads blocked in Himachal",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVnZTdFc3Z1VtUWRnakp6WjN1Q1NmaldpbFdCTVJIUTVqOXhZcF9xcVE0ekplQjQyNXpaa0dQUlVLN2NuZjE4LVR5WllodENFN19qUE5qd3I0YVZVT1UzbVV2RVlvbEUxb0J1cmFRZ2EzT3haYUQ2M1dSMy0tZ1lHMFFFbjJNU2ZkRnVfYkpYc0Z4RUdVY2FuRG5qaTZnSGVvUHVwVXZHOTZBQU1YQ01Fc0Z2YjFmVnR3QnE4eHcwRGUtZ3pwd1phZER3MNIB4AFBVV95cUxNQkFaWUFsU3JibWlZVE1HWVUyUG9YMDVVMGoyMFNDOTk0RjB0eG1BUXNlUk42NXhhWTh0dVRxYWlsRXhuQnNseDJjQ094MmVLcUdQODlueHpwZHI0TDhNNTdHMGtScGRPekhCRGl1aUtuNUk2X3lLb3VqaFo2bFVvSThtaVhPUnQ4d000blJ4d09UY2xaZ3pNcHhSTWt3RWRrLXRzS2IxbWZXMzlLRWliVTlvS0dRWHFuWDc2dUo2Zkl5OHd1Tk1kRThHV21lWjE2Nzkya2dRT0J3SExPSHVEbQ?oc=5",
+   "source": "Gulf News",
+   "date": "2026-12-06T05:35:11+00:00"
+  },
+  {
+   "title": "Tourism Western Australia partners with Tour On for cricket-led India campaign",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQM3Y0blA5ZWVUZWh2SlhjOXhNckJXbHkxZUZna052V25wa2haYzZ0MFJydEdxYnNXYWR6Q2ljY3RmOE15YUlmRVNrTUpGOEQtVTBhYkwzQTdSeDRXWHNhTHpQRDZwWWg5RUJNTnUtbTNVQnNQQmNzR084NDhqSGZzcmZ5bS10R3RwUDg0enp0RnhDVEhiZm5DS3oxTzFXRG9MRVlpZjJKZkxYQUtRRXpsS3ZXaktyQ1NaSE51VXRSMmRvejdDX19Pal96MWhNR1dmX0ZJZy1WTk13a0oxdF8tM0NWRU8zZXd6Z0FMY0RYd05GTmZMNV9z0gH3AUFVX3lxTFAzdjRuUDllZVRlaHZKWGM5eE1yQldseTFlRmdrTnZXbnBraFpjNnQwUnJ0R3Fic1dhZHpDaWNjdGY4TXlhSWZFU2tNSkY4RC1VMGFiTDNBN1J4NFdYc2FMelBENnBZaDlFQk1OdS1tM1VCc1BCY3NHTzg0OGpIZnNyZnltLXRHdHBQODR6enRGeENUSGJmbkNLejFPMVdEb0xFWWlmMkpmTFhBS1FFemxLdldqS3JDU1pITnVVdFIyZG96N0NfX09qX3oxaE1HV2ZfRklnLVZOTXdrSjF0Xy0zQ1ZFTzNld3pnQUxjRFh3TkZOZkw1X3M?oc=5",
+   "source": "ET TravelWorld",
+   "date": "2026-12-06T05:00:00+00:00"
+  },
+  {
+   "title": "Tamara launches luxury battery-powered boat villas in Alleppey",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeE9tTzlYRmtZWGNTQUhqS1FNZ29vU3NhY2dEeE53Zlc3LWhUczF2NVhSQlhSaHh0QmV6Ukx6Nll1YWItQVcxbGh3ODNXRmJsSGxOSW9Pc01hbmcxQ0ZFX3V2S3JmYkR1enNyc1dTN0ZvYzZkNThFMlRzbG1Ic3c3UFE2Z0NMYVpzUVloVTBfaE5QR20xRVhYSXpJVUtFUTBuZjZla2o3RQ?oc=5",
+   "source": "TravelBiz Monitor",
+   "date": "2026-12-06T04:30:45+00:00"
+  },
+  {
+   "title": "Can India’s Villages Become the Next Big Tourist Destinations?",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMmFzWEx6dGdqS1kyQ0ctalNVRVd6MU05UVFyX1VaNEhSa25ZOTBabTU1UTNUOFNPX0xxM05tN2hSNV9idjc3bVFHN25rT1FudVNDQ1A5OWkzaFBWUnk5Qlh4ejFXNXVVMEZ3ZkVOOHM0Z3ZtcGlMRWdSclQySGZObFpJM0k3clZhMzljclJ1Z1pQUk8xUlBXUWs2aFZZVTB5cDFCWEdzREpzZ1czSUt6YkloTTVOODQ40gG-AUFVX3lxTE5JaHRyb3pNLTZNUjlNc1h0cUp5NWhENUtWXzA1QkpoTzdvRUVmbGlVcGJtUTg5aTZPZ2pXNnlFRk4wODIzaVdHV2VuVjBkVzlLNmJfVy1DV3pGQlhCcHo4NnczQW5VelhEOWZubHl6ZUxYN2EtSjg3cGtrYkFGVWtuTjdWZ1o5eHA1bFV4b2duRm9aclNqNlJNdXV0eHN5ZHVvT0lIRGt5RGxnYXBjUGJGaTZadUdBTHZ0YVkwQnc?oc=5",
+   "source": "Deccan Chronicle",
+   "date": "2026-12-06T03:53:15+00:00"
+  },
+  {
+   "title": "Vietnamese tourists traveling to India are granted a 30-day e-visa exemption.",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaWJ2UFo1a2tvLTJDaVdPNEVFOHVKQWh3VTl6V1A2Y3JWdW1STmtjcVlqd1BqN1cxLXJYX3VKcnRMWlNnYnRZRkJoVzJHRlNMUkJfT0I5clVubXV1Rl9nZnBicGhtSHQ3Nm14RllpT2kzZS1ZOWJkbWxYTkp1ZnVWT3Y2YV9CcHg2U0t2TXh6TmN5b3M?oc=5",
+   "source": "Vietnam.vn",
+   "date": "2026-12-06T03:14:28+00:00"
+  },
   {
    "title": "U.S. inbound travel recovery may stretch to 2030",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQclRwcVdWUU1FdWtLc1ppckV2M3NBNnREX3ZsQ3ZsYVluM0t4Y2ZwR2Mza3lpT2hYRzM0OHU1My1qMnVBZndjTXNGS1lhSXFhS3J0eWtVUTIzRnVMVGE0QzJJblpNanBQMmpuWGtuUFVyMkZaRzFqZTREdHF6UHRtWFozclY5RmdZ?oc=5",
@@ -156,78 +216,18 @@
    "date": "2026-12-05T18:13:41+00:00"
   },
   {
-   "title": "World Travel and Tourism Global Summit 2027 to be held in New Delhi",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRmZ4WERFa0FTbmt5Wmx4QkpsRjNLWUVmU2l5MGtBc1NZeXo5ZVdrX3BIVFc1ei1kWEQ5eGQ0MG41MzE4RE1JaXEzd2NreUJEbmJPZGcxUW14Rkl6NTI3QWZjd0RrTWlvUUdZdGctSE05Vld1dEN5UWY3Y25VYVJUdks2YmEtYlpaRUFTUUZRbzBaS3JYZWhqcw?oc=5",
-   "source": "News On AIR",
-   "date": "2026-12-05T16:52:25+00:00"
-  },
-  {
-   "title": "Thailand Approves Major Visa Rule Changes for Tourists and Visa on Arrival in 2026",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aV1lPc0tkTGNXN2t1cjJMTHdGTGNwQjB1WnFUWE5Wd3VLSnpBeGdYdnUxenIyMmdJWWxnbXd1empJa3o2S0FYbDRJWjJxNHpiZUVDY3FZLVVObFZfQUZ4WV9uNm00cTdFZ3JqNnh3?oc=5",
+   "title": "IHCL Signs New Tree of Life Resort in Odisha",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51SXhDWkF1cGFlTk5zZWJQRDQtQm41bFZ0bDYyV1h1YWU5dnpxV3Y1bGtwcmxJVzJ6ZTJZR0pYeHZTQnlEamJQd19OcDdaVjVGY2JDd011WldjdFlFU2VoMUZ1VzA2eXhzS3NBUDFYOE40Vk15bXRNaw?oc=5",
    "source": "https://safariindia.com/",
-   "date": "2026-12-05T14:06:37+00:00"
-  },
-  {
-   "title": "Embassy of India Organises Interactive Session with Azerbaijani Travel Bloggers to Showcase India’s Tourism Potential",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQWx0WUJ4V1lwaHVxanA0Q0ZkSDRZWkpXV3JjUklQaUJsdkNJUF91UVVjLW1nV2xmSHJid0NfczE3TnJleE5OTzc1YXBiTGgwS1I1cFFqWWttOFg0Tmp3Zkw0U3ZZWGZUSFllcWQtVmxwR2dlSVUwd21GTU8tT0Nsa0RKNC1SRmIwaEpQWVJzVzRnVXBZdF9JUVhEV29fN19qTGh4bU9WZ1FSN3p5ZU9NUFNQaEo3WjAtLXU3bHpsUy1mTXBPc2V1SmxabGtPSHpqVGhYeFRjUExpQQ?oc=5",
-   "source": "DD News",
-   "date": "2026-12-05T13:59:21+00:00"
-  },
-  {
-   "title": "Tourism Malaysia targets South India, bets on cinema ads, adventure and edu-tourism",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQXFybXIxZzc4cFBMZHRPVWJPb0gtaGJ3M29nVTJoN0tXY2ktWG9CdHB0allZQ3VSUGFGN2pUdlJFNGlEbFpzNGpCVXRZaTV6ajlqQjBsQ19RSG5SVkgyU1d6U0JsSEFFTmRuOVFKMDRycTh5c1hNbllta01NSm91SFhhQ0owaXZYV2hXMXA1aGlEZEw3MFc2Q0stcC1TeGlzM3FXbnZHR3EwZmUzWm9la2I2REVGN3NzRV9lYw?oc=5",
-   "source": "TravelBiz Monitor",
-   "date": "2026-12-05T12:17:04+00:00"
-  },
-  {
-   "title": "Thoise airport set to begin commercial flights",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOLWVzbnZBTXBhT2x5TndGcDNVYmFWd2dmNjBEUzRud1ZBVmEyUUp1VkhrY3FkOWVLTlpYMDBKYUJUVk5mdld0TXdOY0tFZ09GbW1VQ2dMQkxreVRwOFVFYmN5Nm4zM1EtVFVNQno4Sk5iekxyRmFVd2hESnZ1ODFrQ3g0MGpRWjRyVG8zMFMwYlQ2Zw?oc=5",
-   "source": "TravelBiz Monitor",
-   "date": "2026-12-05T08:09:56+00:00"
-  },
-  {
-   "title": "India begins preparations for WTTC Global Summit 2027",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSE9QN21VMHdialg1M050RmdaX0F5czY2bkNSai04UjRPRGFseDVteTNQVmR1RjhjYkw4UGQ2YVpoWkRLbldoQkVmaEl3ckxxQ2huUExMNkR5MHFLMXNZQktWTjY0ck5SN1BSLTg0QkFQeTdaREhDZjFDOVU5ZlFJM05WeVJOUS1IR004bF9MLUFneDk4WTdoVTdraw?oc=5",
-   "source": "TravelBiz Monitor",
-   "date": "2026-12-05T08:08:16+00:00"
-  },
-  {
-   "title": "National Digital Tourism Stack: Building a Digital Highway for Tourism",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdmk0d0hINHFORllvcDQ4RzZfYzdoM2VJQnAtRjgyM1Q4RlJKaURxc3dWak5vWVQ2N0pCWXh1T0kzTG43cXFaeEk1TkEyZ0JwU0JTMWVwMTFqUU56NHM0czFtRGJHODhfeUw2NFo1RXduSmUyM3doV1JJTzRhWTJ5WEZMYU53dnB0ZTFHV2FTekhBV0NxX1pDWEhqbW1xNWJfd1NFX19HVFJBWkJ1cGUyMw?oc=5",
-   "source": "TravelBiz Monitor",
-   "date": "2026-12-05T05:30:05+00:00"
-  },
-  {
-   "title": "Vivanta Launches New Property in Vrindavan",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pTjBDZFRIdkZmcFBIVHJ1VnNTMW5rR1N4MGtCN3VTd3B6bmNnOVUyUDVRS3pzbWs4NnRyalBSNlhWUUJuV092d1ZJaVg2dGVNYkJFczByZjY0N0pXVU5XUTRnX2owMnZiTUhwYmhZTnFwcDQ4OHc?oc=5",
-   "source": "https://safariindia.com/",
-   "date": "2026-12-05T03:47:17+00:00"
-  },
-  {
-   "title": "South Africa eases travel for Indian fans",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMEhlX0o2Q1pjUGhueFk2bERicmxSd1Y2WnJEX2U1bEFpcUVNenFJT3V3OWh0UENIYU1LRDd3bWxFNk1jNFlVb3FVZWRvMExFamoxcDV5Y2JlLUNtWjhnbm84SVF1NHFDVnhNeS1UUGduX3BYSVBocFNPbjJwS0E0SmdlUjNCMEJPenlxMw?oc=5",
-   "source": "News Karnataka",
-   "date": "2026-12-05T03:38:01+00:00"
-  },
-  {
-   "title": "South Africa Launches Visa-Free Travel Authorization for India",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYXYxbGxCWjhkcXgtZ2EzdUNTWDdCNTRoaVRiMDFTNUl2S1VkSXRpSjFxdllRaERNUUtHaDNCZ0d1eTZLTVQtcktjbi1wYmo5Q0lybGk1Sldza2d1UXFPRnFJdUU1bW0tSUNxaVN0ZjRIMm9uNHlkZWd6MXJPQ2pwVVV3ZEFyQlU?oc=5",
-   "source": "Wisevoter",
-   "date": "2026-12-05T03:12:00+00:00"
-  },
-  {
-   "title": "India’s Ayurveda retreats are gaining interest among wellness tourism fans",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQVJRNVo4anJtUUlrZU5LalNjMUxiVmUtZUpiZTdfaGx6Z1ZRQjh6VmpiLVA1SUtPc0ZYeW5RN2huWms5M3V4QmpEVDhFcHRYb2lNRWVhS3czbHZ4cjRaNWRoT0JMVUJSWm1vZXJJd2tGUlRySi12WlZSSzJMcUdsTElBeE9OWHNoS2pUcUt1VU5SUWoxZ2drNGY2RERiUTcwanlPcGNtWDduR2NoUGZtODlrVTFibGlmaWhmbm5Yb09BTGtQVUdN?oc=5",
-   "source": "The Star",
-   "date": "2026-12-05T03:00:00+00:00"
+   "date": "2026-12-05T17:36:11+00:00"
   }
  ],
  "visa": [
   {
-   "title": "Indian tourist griping about M’sian visa need told to “please go S’pore” after threatening boycott",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdzE5a3hnVWV6eVdwTTlNbTdBRWlSTmZVYS1iTGFmcDhwSERzNE4zUGRqWlBWZVNjSTJIS1o2SVE3WGZycEw5WDd2bm5UNHVkMXc1UXo0ckM3cVktQlhaSk9XWEdjOFJNSHBTaG5HTXl6VDd2RjJwNTVsY0NVVnExUUxnNFcyb1VwaVNkVWtGTVoyM3dDMDc5SHNycU5HZmFsejBwY1Jjb1F2U3hSbUEtSVhUUlFPQ0tqalJsNWtacVVlXzVyLTZ3?oc=5",
-   "source": "Focus Malaysia",
-   "date": "2026-12-06T01:51:56+00:00"
+   "title": "Morocco and Egypt e-visas: Nigerians not on either list",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ2dUaHVycDh1Z3Q1V1JESW5KODg4OGJWMGRkVDUyQ04tYlFWRUtOWWd4allZWUZzR2NmV29IblRnWm5yY0RsUXYyUXpsUGo0RGhac2lJbkdjT0ZBSjJVcmRaOFNicTE1a2cwSUtkdEdFSk9zal9mcmFMTDlXXzJvajE2OGJHZVRtbmppalh5U29QR3ZzbjlxN1M1dGs1T1ZMVEtRUlNB?oc=5",
+   "source": "TheRadar",
+   "date": "2026-12-06T06:40:01+00:00"
   },
   {
    "title": "To obtain a tourist visa for the Democratic Republic of the Congo",
@@ -240,6 +240,12 @@
    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVVBUUUJnSXcyM1VxSlA1d0dtLXVIYUhfV3AtTzZfZW9ZZF9LVmY1ekhNYlZOTnczbWZPLXlWU1R4cV9JdXNWeVgxNU5RaklEc0xtYnd1MzdqbWZFU2JMOGRsZnBVZGFSMlNxT1haZVp3N2Y5a3ppNXJ0STdpblZTakdiSGx5MzV4Q05tZHFpTlp2V3R0QWZJalhmTlB3YmhqbmhpelZud2o2WUo0WTJZNDRfNUktU0dVUzJETFVKNEZ1ZThHb1pMaVBVNUg3NmtuTmVKZlMyUjZQVEJVZGNEWGVsN2TSAeoBQVVfeXFMT3JYR2lCWHZTenVDdUNKaWUxNlVCVy1DX19qR2xpd3ZVLVFwYWtkekJDOEp3blEtRG1CZ3NLcVgzUFR0YUNXdzY0N0RhTU9HeE1XLXM3Zno0ZVY2Z2lqSC1WZmctLWprb004dkFoSVFibUduX1FpamFSQk13NFltNTU0SEZldXpEQWNHcFgyc0hQRDFWVm93S05WcUtZLTJTTEE0Ym9OMWxfMXA1WlFxX3BmcTRkRjB0N01qRHpRQmJpRGRLNkY3MkZmclJZc3lwbl9Wd1N1d1l5ZVFaVDdVUlB0RDRQU3pvZWh3?oc=5",
    "source": "Hindustan Times",
    "date": "2026-12-05T16:08:34+00:00"
+  },
+  {
+   "title": "Thailand Approves Major Visa Rule Changes for Tourists and Visa on Arrival in 2026",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aV1lPc0tkTGNXN2t1cjJMTHdGTGNwQjB1WnFUWE5Wd3VLSnpBeGdYdnUxenIyMmdJWWxnbXd1empJa3o2S0FYbDRJWjJxNHpiZUVDY3FZLVVObFZfQUZ4WV9uNm00cTdFZ3JqNnh3?oc=5",
+   "source": "https://safariindia.com/",
+   "date": "2026-12-05T14:06:37+00:00"
   },
   {
    "title": "India visa for Nigerians: no e-Visa, ₦819,200 fee",
@@ -264,20 +270,20 @@
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPY2p2XzlSVjdobUw0Um0ydzJrRTJSZEFrQ1RRMjlYdXB5azREZVVuT091SHBqOGZhejBia0JWMEdLajNvcjNFdFdheFVydE5oaGlJTzZZekd6ZG9SalhLa3Z3U1psa25iamtNZzQtZ3JXRXlleXYzT2tGNm9rOTN1QjNKOW8tejZxTHFmc1VTdEpyckt5dkZWNHFR0gGfAUFVX3lxTFBvVF9SWklHMWNpYmVjT3VsdTh1WUxnMGNKaUJnNXVoa3ZWeHVmTEFtTHFlaV9raUpoZ0M5UWJTcHV5ZG1sczlFekVqYkp2YTE0NWxTY01fcG13dGRaVFJabXNjUVkxdXB5cFFadVpaM291Vkt0YVVhS2lIMzRJT1I2SzhhTEpOdE5XTHRWV0RRcVZYWVNHVFZyWWFsRVBSUQ?oc=5",
    "source": "News9live",
    "date": "2026-12-04T10:41:31+00:00"
-  },
-  {
-   "title": "Thailand Approves Major Visa Rule Changes for Tourists and Visa on Arrival in 2026",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aV1lPc0tkTGNXN2t1cjJMTHdGTGNwQjB1WnFUWE5Wd3VLSnpBeGdYdnUxenIyMmdJWWxnbXd1empJa3o2S0FYbDRJWjJxNHpiZUVDY3FZLVVObFZfQUZ4WV9uNm00cTdFZ3JqNnh3?oc=5",
-   "source": "https://safariindia.com/",
-   "date": "2026-12-04T09:08:08+00:00"
   }
  ],
  "flights": [
   {
+   "title": "India to reallocate SpiceJet’s 11 daily Dubai flight slots to other airlines",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNME9pZGtvNlgwaDh3ZUhOU0hKY2NaNmpvcGVSaWJwWG1hSFBUTkhLTlpDUGdFNkQtZnlxeVJEX0tjVFdWYjRBUjZ1SVdwd3VUYUt2ZlI0b1NiaUFkejdtaTl4QjRjSjNfN25iQTNwaEZKQXdibVFHWThqUklKc1lpelBEU0JQbGVJNjJZZFgtbGFfbnRmTldTemU4VjBvdGVVY2hUem8tdlA2QXV0bzRfSkRUYXdmQl8zUEIwdUhrY3A1VmptRnZEcXd3UlZPRkVSa1dpRUFn0gHbAUFVX3lxTE5vVlM2dzdhRkVNTDRCVHdnYUlXcU1IOVctUUswWnJ2NWVXOFVUckwwUjA5TVNXaUJocmxGNmh1MHN6eUJrU2JLS0xRUUMtS3k2aWRUaEpsRVlldmFKREp2OGZYWlc4czZQZ0IxXzBCcFZNZXdNUjNNRnFvTjJZbnZ2eTdVcjVlZ2lQM1FUS2tMcHQ5M2M1cTRyZlZZTEpaVTBwcWdpTzZSQ3BXdWpLdUZ5UmNibV9vNlVwZWtCQlRmUDlzeWtmazV6SG01V2l0WU5LckhkS3lfTmkxNA?oc=5",
+   "source": "The Economic Times",
+   "date": "2026-12-06T08:28:01+00:00"
+  },
+  {
    "title": "Batik Air Subang launches four direct routes this December",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPanFJZVZ6LWdNZnBqampSTkRWaWtGRHJ2bkJWdENzdUpVRHg3alFWY1I5NEUtYjVMXzhNeDJiMndESHRSZ25MQS1qNUNwUXZTaHp3MU1DQ3lSZUlYajU3OUZjTV9ud05yNExtNzhZeVVrZXpLc3pJN3ZsYUpSS0pTaGlDd1MwQ1k?oc=5",
    "source": "Citizens Journal",
-   "date": "2026-12-06T02:00:05+00:00"
+   "date": "2026-12-06T01:38:41+00:00"
   },
   {
    "title": "We flew on the new nonstop flight from India to Tanzania; What travellers should know | Travel",
@@ -289,7 +295,7 @@
    "title": "Air India Adds Premium Economy to Bengaluru-London Flights",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xcDBhQ1VweUlCbEQxeDk3dU1VSzYwX1VaRmpQdEJILTJoMTZDTHBzTnZyTklEeDI3dHNsdGwtMFdQaGUxdXhTS1RubjRKTWtudUxQdUZSTWVqb1Bs?oc=5",
    "source": "Wego Travel Blog",
-   "date": "2026-12-05T21:25:31+00:00"
+   "date": "2026-12-05T22:46:10+00:00"
   },
   {
    "title": "‘This is awful…’ Tharoor raises concern over air travel costs for Malayalis working in north India",
@@ -302,6 +308,18 @@
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE54T1dIajExckR5S0U5UDBfWnUwRGJiM1B1TWxmRXBrUERxdFROLXJEdUs3aUs5eHZlOG51dVJ1U3ZLRnNKdUlIRmhsNDNXYXlvNHZTbGNQYVRPN3Y5VHVqeWpBNENoYmZSMWxuVzBTQmdlN1ludlVCaTVOUVBOUQ?oc=5",
    "source": "https://safariindia.com/",
    "date": "2026-12-05T10:25:58+00:00"
+  },
+  {
+   "title": "Planning to Fly with SpiceJet? Scheduled Flights Halted, Check What Passengers Need to Know",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNT0RKaFpLQUFOemVFVmdxV2VxUFVxNnd4enlfcE04OWpfbjkxd2RiUGVKSVpUTUw5OE1LOFF6Zm8tYVRKOVhMU1VVTmhjV0ZSaTNoaGdaZFZqOE13WTFXdXhsV0FOM3ZrdzRLQVV1Ty1iT3ZfeUxZczllWU0xRzE4NGUwQkxFOWZ2bnc4bUVzN2Z6N243bzg1cklxVl9sSmdlRUJjbFRUMFRxSDNSX0pReE1FQXptcEg3bS13MFdfYkNoMkdIWFU1VVRsZ9IBywFBVV95cUxNT0RKaFpLQUFOemVFVmdxV2VxUFVxNnd4enlfcE04OWpfbjkxd2RiUGVKSVpUTUw5OE1LOFF6Zm8tYVRKOVhMU1VVTmhjV0ZSaTNoaGdaZFZqOE13WTFXdXhsV0FOM3ZrdzRLQVV1Ty1iT3ZfeUxZczllWU0xRzE4NGUwQkxFOWZ2bnc4bUVzN2Z6N243bzg1cklxVl9sSmdlRUJjbFRUMFRxSDNSX0pReE1FQXptcEg3bS13MFdfYkNoMkdIWFU1VVRsZw?oc=5",
+   "source": "Dynamite News",
+   "date": "2026-12-05T08:55:28+00:00"
+  },
+  {
+   "title": "Top 10 Best Airlines In India In 2027",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1EX2RUOGtDVHRlYy0wcWVOZE1oRjI3Y2FUVTVFeHhCanFxWVJoNUk5T0pZWTI3SzMyZ2NnS0ZZb3BqRmlWMmtJdnRZVUJtWlppeHJVZXZqb2FnRlpsZkFqdF9MYTdoem1wME50d3psMWNNUTdmRk9ETzBMWVJpQQ?oc=5",
+   "source": "www.inventiva.co.in",
+   "date": "2026-12-05T08:30:47+00:00"
   },
   {
    "title": "India's SpiceJet Suspends Scheduled Flights For Six Days Amid Cash Crisis",
@@ -322,102 +340,84 @@
    "date": "2026-12-05T06:11:45+00:00"
   },
   {
-   "title": "EVA Air Restores Taipei to Delhi Flights With Five Weekly Services",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTEYyNDhia1hfXzd5eGNSUWxVSllGSHExUzRnYTJaWmNZekFVRVN1WVBjMkxZRW5Vc3ROcjN5eTQwbFFSNnplUUtQSDRaOHcwdXN4dlJ1UFNobE15SkFGeGdNV3kxd2Y5bDF4WTBEajR5WlVhMy1ieEF1dUhzdXAyeGFGTUlVNnF6YzRkRC1DSWFhaG93MGstX2s3REFOUnZxRm1oT2pzZmg4X0dwMUE?oc=5",
-   "source": "Rus Tourism News",
-   "date": "2026-12-04T21:00:20+00:00"
-  },
-  {
-   "title": "AirAsia Expands International Routes from Bangkok",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GT1dILTM5UHpQV2x2QVZwcXVsb0RrUE1SQ2wyaHBCTlk1U1R1aUx5SWxXRmtyRVlwOEdQQzMzUHlieDAzb2p2MTFlNVhYMElPNWlJWmZ4bkdjSDk0bGt0cUVIMlZrcXliLWFJQ3VsV0FXQ1RMVndndGFmRGFxTEE?oc=5",
+   "title": "KLM Opens Grand Café KLM",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Yb2NoQ0w4Q3A3eGNfMU4yLVpoTGg1QUFJSS1RVkFCc1pTdUphdTBTWnZyUnNNVnZURG9MekNyeVBTOENFRzBka3RxbHpJZmtYeThieGFrZ2FfWTY5akE?oc=5",
    "source": "https://safariindia.com/",
-   "date": "2026-12-04T20:06:35+00:00"
-  },
-  {
-   "title": "SpiceJet cancels all flights, leaves travelers stranded",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWnRMcEVnNWxaVUhBLUtCdXlmRk1yNHMtMTFBdGZGZTRTLUl4NWRDbDBYVnNiWUdVZ3d1dFU4dWhwOTlrWUdwcm0wNW5ESVNTWElrbWxpR1E1U0F3cVBWN3J4WkE2VGFCdFllUHNrRW5SaDY0MlIwTURjN3ZnaE9rOVpCTDI2TzVGc1B2X3F0SmpLMDdfekkyTXJVWTY4NHJYaTJ0SFJXWQ?oc=5",
-   "source": "TheStreet",
-   "date": "2026-12-04T19:30:45+00:00"
-  },
-  {
-   "title": "Go farther with OTT",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1OMnhWVG1XcktMR2wzWWpiMXRKZDU4dUpYdm9STGtRem1Sbm9mT1ZPUVZBUHpKblQ3R3VVVWRSU2NXV3Zsd1g5dEE2WkRCajN4YTM5b3R2TTdjTlh2RVpuUWxTV3NlcHp6cGpLSk1xRDdQZw?oc=5",
-   "source": "Travel Weekly - Home",
-   "date": "2026-12-04T19:13:40+00:00"
+   "date": "2026-12-05T02:13:49+00:00"
   }
  ],
  "airlines": [
   {
-   "title": "SpiceJet loses UK court battle over $114 million leased jet dues as cash woes mount",
-   "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPQ21VWm5XVWR5VUFGelJjZXlieFZiaV9EWVRWTm41RzIwY0N1MFJseVp3WlZ1blVlNlF0WDU5VHQzeC02bU11WWNnMjg3dUcyVWxXNUs4NVdoUjE2RTROX2NXZmNxTk5xLVFSOUlMYmdaMnpkb2VDZHFiRDZ5Y0xYUVEzeGFMa29XNzRjV1poaXdkblA5d2dCaHU2VnVjQVB3LXFzdFRyQTlndEV0b3JZTk1jbGgxTEFkRXQ2am1tM0x4M1BTNUFlQ0M2aWtkUWN2ZEYxRmhodnB3anp5WUpDQUs0LXBTbDUxTVpsdDJUdHlKRTVFS1dvV0VSV3FiVkZIanpUZkFIaWFYTy1TSkRXQ0Y2Tk1OZnpIOEZpcnZEWW04aVVBWFlXY0R5YjVfaGYxNEt3M9IBugJBVV95cUxNRUJ2UjRIdGREc0ljdGxFa0FBdkNMUFF3TXBxdnBzRG5ueWo2RC10eDRsekttb0NYWVN3eGhTWmhvZkVuaGZBdEdBcDZyQk5uWVVEN240ZHk2UWdhclhDQi1DSHBPVFp3aVFTS1VYQlhiMUxKZzEwUXVHa1hyRGpHc3ZvSjlwazliemRpTFlEWkxJNkNXaXFvTW42aGpGcFotblljZjVnOE5DTmJkT3RKWEZCMmc3RVZaQUtEVEI2VlVHSVJ5dURtblJ3Y2F2MVBJbEJ6elNZREtKOVdqem0yaHZOUTdLRUgwaGFNRjd2ZkViWC1PWFY5dXVUU0drc0RlTTd0bEU3LTlsX2dsWnI5MkhyMlJTZG1qRE9MaFF1V0lMMzVFZFBQYkhsT25DZzA1eHVYSFZ3NlFpUQ?oc=5",
+   "title": "Air India addresses claims regarding Kolkata–Delhi flight, defends pilot on flight announcement",
+   "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOOEJzd2NTNkdLcUhjejl2YjRFZVRqVzZaNi0wdGlSQUU5cVUyZnRFNEJ5OWpTeXpOcTJkUnk0NWNCeU9NTFAwUUViV0stem5zRnBhcGxleVNXM1htTG5vSnlSRXVTM3pYZXVLQmJ5LU0tMDBBWmR1SjBzTnJOcUlkMDIzVXVLYXJXSlR6ZHZxaHc3VDNjTU5pNnJqUUR3dXJZNk9NZjdZLUxKcnNIMXhjUnFMSzNEX3B0eDZTbF9RZkhxRnJUSW83eTAwbHhKR1JTbl9XQUkzaHR3ZE5zZkoyeHVMUzFWMURjZ2VuTGNJcXZrb3JLQU5IUWxEb1M3RVRkQmJmQUxsWUJIaVIxRmVqM1MzLUhZXzV2dHRUcm5HZXR3TUV1TldraUo5VGNtQkNy?oc=5",
    "source": "The Economic Times",
-   "date": "2026-12-05T23:17:05+00:00"
+   "date": "2026-12-06T11:36:50+00:00"
   },
   {
-   "title": "Airline News in Brief 06 December 2026",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9JekR4X1N5ekh1RFBHakZUTHB6RUdoZk9HMmQ1M2FibHl1NGFjeHNNY0hjenpDWVVKekZCSGY1RlN1T21Vd3dUeUVNT1FwRnJqZWdIcnJJbmZPLVFoVEVvQTF0cTE5SnNUU21hY1VhZ1lhdF9SMTFxTDZn?oc=5",
-   "source": "Asian Aviation",
-   "date": "2026-12-05T22:14:47+00:00"
+   "title": "Passenger questions Air India pilot’s conduct on Kolkata–Delhi flight",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ2UwSWpmUTB5NVJGU21pWTY5cjdYMVFjVjZhZlFCNXRKWFExZndDNndieHFOTHhZWl92cHNKbjc4LTI2NXdxU3JObWJzQTcxLXoyZXIydVNDNXhNNFlIem9FMkZjeTA2bTFFSWFuMVNBTU9ERm55TFBiS3ZZQ1A3SzR2d05SNm9lRXlsQlBVb0hmNVREOFRKbWUzeUlBZmtNeXNUcg?oc=5",
+   "source": "NYOOOZ",
+   "date": "2026-12-06T11:05:24+00:00"
   },
   {
-   "title": "Air India Adds Premium Economy to Bengaluru-London Flights",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xcDBhQ1VweUlCbEQxeDk3dU1VSzYwX1VaRmpQdEJILTJoMTZDTHBzTnZyTklEeDI3dHNsdGwtMFdQaGUxdXhTS1RubjRKTWtudUxQdUZSTWVqb1Bs?oc=5",
-   "source": "Wego Travel Blog",
-   "date": "2026-12-05T21:25:31+00:00"
+   "title": "‘Pilot ‘Not in full senses’: Passenger flags safety concerns on Kolkata-Delhi Air India flight; airline responds",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNamlMTEVDZ3YzWThmc2YzSGd3cTZ2N0k3NnFhSE1lbVFqNjhSSS0yc1pnbGxrc0I3RzRrRVZ6aGFTQ1JRc1R4WVE2ekt6THEzWWNaRmVPX2cyZFJiUzNxSWRRdGQxR3BpcTRwTHp4VndWUVg3VHN6M2I1c0lvOHAtT08wbUpQc2tzaWwxMUdRSGFkMEZvdndTcU5hWXl5bE13c0lMTmZ5WTZiWlJfWG1fYUdQckE3MG5TMTFxV1h2a2k4NlpiQlQtczJQRjU3SS1kM0xWMnZ4X0t6Smo3WTljWE5VcXFBekVCT1lYR2lhSdIB9AFBVV95cUxQZ2RndkF5bUQwRk1TLUliTFBCYXY3cVM4NzdUU0xFZFUzdHFLdlFMb24xek84WTM1R0c1M0hMYkdnZkJXQ1ZOeGEyWWxoRktNVFpJTFZqcG5ieEtBYlBWZjdqc0xqUVZGV0x6YVlKUl9oNjFSSnV0RDZLTFZxbDNGZURVUXJnU1c4UGYzOEd0NTd5Q1RyNHBvNlJ6bVJ0ZGhYOXRPUGZURDliOU90eFFvVEhDQ2RWMHJjRjJUV2tDV2MwSWJpQ3g4MnBkQlJBekNTQzVGRWxPdTFqODNYTnBaMG1qcGNkdUNTVkdCVExPakhRdW8t?oc=5",
+   "source": "The Statesman",
+   "date": "2026-12-06T10:48:00+00:00"
   },
   {
-   "title": "SpiceJet’s vacant slots may not cool airfares",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcG1kRWt2ck9NX1VwUmcwZlhCb0JyYmZ3SF9tTXY2Nl9tVkoyNk92eG5aSjFfNllsMjlNS0Njci04SEdhLVVKci02V3ZPaUdmdkkySlMwakNQUlZxNW5Md1FtWE0zSy1zS0ZGRHJUTlRKV2FzNWhNZGZiS2xYNHpBT1ZPcERQOTRJQTZSVDQzVy1IUkFaRTFURVBRUDQ0ZkZhUzFHa0lndnFhRmdnYm1PdGFSbHZ5WnI4dWlTeE1idW9vbmladXhTbXR30gHPAUFVX3lxTE9mdENrRm1XYmxTSGNMd1NqQWktd3FiYnVqdUkwNVZTVnV3cXMwZFlqbUZyOUVuMlNubUtLY3FvNjNkNmRySl8xSWFGbTZJME5GXzJYRFlZQjhCckJvQWQ0b015ZmQ5MnBYY0ZSOURRRTZwbDFWX3p3aUdybDZGWnp0STJwWnkzVUxnMlRPdEQzTGdzY25CSUZmcENXMkFJSE9qdE1pWHByRjF1WjVyQmtLbGhtOU1VaVU3T01rMXlLNzQxX0NEeVlRbkNKcktYTQ?oc=5",
-   "source": "The Times of India",
-   "date": "2026-12-05T18:55:00+00:00"
+   "title": "Author Urvashi Prasad raises concerns over Air India pilot's conduct on Kolkata-Delhi flight",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMldHU0l2SWphSzEtRzZCYWJOTnRZNFVjTkdYVnFmTWUtRkRuM3lGQUNtTUVCVEk3a2kzYkM5dnlWMHJObmpwVmp6a3R0eXdaZU9DcGhaLWotaUZQRmhGd1dqM2k2ejR4YVR5RTNFVkFoNGFQNzRhM3hvU25ScTB5QW5MVEFkOWxZRHhoLTZNNzhXaUdYZjNBZWhjRk12YThs0gGuAUFVX3lxTE5lMDd3VVpMN0cyODlvTG4zQ2VqWDRHSzlxRENlMFA4dVlHZkVyZWQ2TVRCRV9xVEs0ZmozRHo1bVprclhwOWVzV1dQRHluclJNQ2k4eHFvQUJ6WmYzME16WTZub0R1LVBxZVBMQnRyV0hueDFYRF9SZllubmVVOUhId0plSjB3MTJ0WGNrQW1Xc3AtZnFzbHNPMk9XOU1aUGZhelRHdTdGTF85dk5sZw?oc=5",
+   "source": "The Pioneer",
+   "date": "2026-12-06T10:32:22+00:00"
   },
   {
-   "title": "Air India board backs turnaround efforts amid INR 22,000 crore FY26 loss",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdmIwdjdaNVF5cGdyYlU0UW5Wa21DV29adENfby1odHBFQUpyYW9xZ04zWVhmSUxqWGlVX21DWWtEZzdXLUN6N3RBbGoyTi0tS0s4VlFwQ29uajdFUXpfakJRcXcwVTJCX0tPcWhiVS1qZjZkNThxbDYzbDJsd2JhVnNjTHhLbVdfOEtscWJXZV9MaHRTMWptN0prSTRlQV9ZTC1aeGRYUlRFN00tZmc3WkZMckZCNkUtdkhlOER2V1VHZw?oc=5",
-   "source": "PropNewsTime",
-   "date": "2026-12-05T18:19:47+00:00"
+   "title": "Air India probes alleged irregularities in engineering contracts, executives under scanner",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQdl94OTZoazFtMDZsa1h5U2xvNTZQVkdWQXVvUWlVYU5mbVRLdHNXMVotNVRIaVpZZzExcHk0TW1oMDlxd1BSRHN6ZHEzcF9vZVF0RjVTVnpQbDJ2MXV6SVZVQURUb1VpSzRxTXhzQ29LRHJfcUMzcGJSRVBjdUMxS1lSczlRZDk4WlhwZkpOZ0NzT3QwUF8yZXRLMWtfOEs3ZzVLZjBiYTBrRG9ibVFiYWdLMEhIdXUyb3AxVlY1cS1WWVFoUWZSUjhoX3ViZ1d0a0NiZC1DUzNJTWJib2h6UWdaTmM4S0lXMms00gHrAUFVX3lxTFB2X3g5NmhrMW0wNmxrWHlTbG81NlBWR1ZBdW9RaVVhTmZtVEt0c1cxWi01VEhpWllnMTFweTRNbWgwOXF3UFJEc3pkcTNwX29lUXRGNVNWelBsMnYxdXpJVlVBRFRvVWlLNHFNeHNDb0tEcl9xQzNwYlJFUGN1QzFLWVJzOVFkOThaWHBmSk5nQ3NPdDBQXzJldEsxa184SzdnNUtmMGJhMGtEb2JtUWJhZ0swSEh1dTJvcDFWVjVxLVZZUWhRZlJSOGhfdWJnV3RrQ2JkLUNTM0lNYmJvaHpRZ1pOYzhLSVcyazQ?oc=5",
+   "source": "Storyboard18",
+   "date": "2026-12-06T10:31:01+00:00"
   },
   {
-   "title": "CTI asks govt to halt fresh SpiceJet bookings amid flight disruptions",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYTVFRnRhbGhMWGUtY1JFUFNLcU1SYVJpcjZLRWE4clhhemp2T0hXUXkzS0JSLTJ3aUZEQTRNazZ3cHFoUHFJQ2pMSlBkVWdJS1VHM1BXWnlUanZ2SlQyUTlEakZwWHdYSnduOWFjaG96WWNReHYzbEZtck9RSTFmVjg4d3oxV0xKTjhZNHV3dXZUSEUwMjlhZVk0dFJLcVB5NWF3eFBrQ01BTjdrUC1sZHM3dC1kWklCM0N0N2swOWI1VldJc3E2U1pKdUdGbzlFMi1XTV9hM2nSAd4BQVVfeXFMTkoyb3NLbV95UDN6bkVwVmlKLXhST1JBQ2QzSERYNmc3b0JseGhtal9JUlhrR3hQaDlHTndWSUNVVWZJR0RweE15Q3J1TTZGdkFpdW14bV91b1RXQ2o3MGZaaGRGWUZYbENrdTgzSE1HQ3dQUGQzRGNSR0VNbThHc0V2OXFYS184SkdOS1djQ2l3bUNUWWdPVWFBb09SSmR5aDVjMzBjUElsRDh1THZ6N0FQT3pBTW43NWFrNkd1cTJKa1RsVUczQTVTc3VTbV9lNlVZTjVsUWM0bjdWLWVR?oc=5",
-   "source": "Business Standard",
-   "date": "2026-12-05T17:41:12+00:00"
+   "title": "AIR CONNECTIVITY AND TOURISM PROMOTION DISCUSSED DURING HORNBILL FESTIVAL",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWkNjTXJIWk4xOV8xTm1KY29TN25RM1dFTlU0NEx0NHV2WUd3OEZGN1YxMlJTS1FFVU1ZanpRbjNBcTc3elNSQzJSMUV1ZHlhbmY1VHI3bVlfd3ZyLVcwVlZqblB6WnZyTUdIdmdudThPS2pfdS04alVjaVpjYzZvSlI0N0VVMGFvYVpTcTNDVEtGZEhHWXZTTy1Nc0MyM2JseUgwZ2hsTVdmaHZ1X2E4aQ?oc=5",
+   "source": "DIPR Nagaland",
+   "date": "2026-12-06T10:29:37+00:00"
   },
   {
-   "title": "What went wrong with SpiceJet?",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5USDV1Y1dyNFZsbGpaVXIyWWljUkNXSlpIQkFPQmw3eEIyamVwMUg0eU9vSU1iNXlSZzZtZmJvZzFJTzRXVFptZjFJdFdncl9aclBqdW8zeG01LXVFZ2J5NzhBNlJqZUFWejZwNTN0WUg?oc=5",
-   "source": "Condé Nast Traveller India",
-   "date": "2026-12-05T16:30:19+00:00"
+   "title": "Spicejet flies into ₹1,809 crore loss in FY26, auditors raise ‘doubts’ over airline’s survival",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQNm1NekNabmw5UksxOTNmU1hiUWJPRUhNZEtLT1prVm0yLWFMVmZ6QnpIeXg0dHJlemxqYkd2QzRwWDZEc0tQd0FScHY3T2hPQi0zVEF4QW5zazFyeElpZEdSRTFPaDlEdEMyNjFMUlpqaG9RRWRIZ2NGQ2U5VVgyNnZCVDJxTGlFdUttSWN6R1JSMjhvZ1hReGtMT0NBYjZ2TDZJWW5aczBvVFFIRUVNR0tiWXp0YmhELVRjN20zTkdfSmthQ2loWDFpOEM1d3FqbTB6SkNSQklqVW9TS2R5QXBYR3lkMzRqQ2tn0gHwAUFVX3lxTE1xSU9MdEMzU3ZOdl9YQjF3MFUwTUI4cVdlTDVETXdoZmRWcnZ1T3NORkJpcWtvT1ljeFEyRVdKMnk2OGlYVE5jaUJwOEVFNE11bGdDOFllcHhGTm5yNnRXOWJ4UUx6WEhBQ2RPblVucy1qZGZSdXFrYWdyUHlsZV9GVW5pWEFQb3hZMlN6dkhScW5HQl9IR19xTmFFMkIyRXdESUVGTVlXaDFUNlNjMWktQ014dUp3S1BPWUs0ajBWQ19ndFBkMFQycVAxMWxlRTMtWlRUVi1VN1BQcnJrZVoyOGhJaV9kQlMxZFlsejFoaQ?oc=5",
+   "source": "ET Infra",
+   "date": "2026-12-06T10:14:54+00:00"
   },
   {
-   "title": "SpiceJet faces fresh crisis as Dubai flights remain suspended, UK court orders $129 million payment",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOaEJYS29Rc3hnVWt4Mlhmcl94Sl9vYWk3clBKTF9EN0xqVFk2N2Q0Z0I5aXFOWUVza0Z5Q0VIMlJOQVpPR2dBc0dRLW5IOWpFSUJIN1hXdkNhZFROenc2Q2NxbXNmMGFBa0FVZy1UMkMwc21ibFlFUWVqT1FqUXJyZFhRQkc1V055WE5OWkhXaGxLRFBtdnFaeXJncHFJSnd2dWFMSkVSQXAyRWxvVDNiN3JlbWVKS1VrUHBLclI4bGlVc0YtaHVMbS1ncEFydlRNdkdKNEpxUTlCTWpMYkNTTlViQlI?oc=5",
-   "source": "Indian Aviation News Net",
-   "date": "2026-12-05T15:48:25+00:00"
+   "title": "Air India looking into alleged irregularities in certain engg contracts, role of some executives",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbGJLTG8zZXBQcTlzbW84Y3IzUnVnSDV0VFBFYWF1TXh6bmNkRzIzMzhVb3lCYlBRUW51QW9CR054YWM5N1pFZjJyUjBsS0JBb1ZyVzkzc1lpOXdZWllDMU8xWGxsZk5KeVNERVJiMDRGdVdiX2taT3NQdGViZnlHQmN5RFliU1RzV2Q0dnBwc010WlFWUnEweDZMU0UyckNMZlM5ZVNiNVprRWZ2NVVJYmNodkFRVXFzQmd6dG9DRm5pSXlKbUh5cXN1RHRJOFB0NDdNa3R4X2hRY2xPVmVXWDF4STJnd9IB6wFBVV95cUxQT0hGNFdnc054WElnWUhHQzBXaGs0U1NWT3VISk5ETl9ocVJkTXlOR2t2QlBFb0tqeUNwM0kyRklvd3hXMXdXWVA2eUFxMTZSYndScEhIV2NEQ0JzSXNHdndIS21kNmpOcFpfbnBuZEhwWS03eHVWbmRIM004bktJNXBkcXB1cGJBRlNjTkNqNm94cTZKaHkxZ3YtZmR6QWduZkZyR01zMnlVby02QnNBYnJYZjM5RXRSSWNpbHRLRGl1SFE4T1BlVkkxYnF4WklSTmxickh3OG9NT2dQaWtsWlYwdlFFcGgtLTNz?oc=5",
+   "source": "CNBC TV18",
+   "date": "2026-12-06T09:31:11+00:00"
   },
   {
-   "title": "‘This is awful…’ Tharoor raises concern over air travel costs for Malayalis working in north India",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMm5XSkwxVjY0aGU1VWp6RzBReDBlSmtzU0U4d2x0WVl6UnJrSDVoMkJSU0JUMURSOVVhS0hJcVkxeHBXUXR2ZC1zcVhyWDlqYmVjOC16RThzSy1VRGRNbVBHY1lfTXdDZ1BrclptSVhrNzUyQmdzd2tfeWFxSWYwOHYwOFhySjNtbjhyblhQRXRHcVpMSzRCWHk1cjVMNDVIQmFmR0RiUC1NalNXSHRkWUdNenhJLV9DcWRqSEdSdkx5NzhnV0dPby1CNEpNbVViTU1xTUFRYzJHZko5eG9hR0JOTS1fRk3SAecBQVVfeXFMTzJuV0pMMVY2NGhlNVVqekcwUXgwZUprc1NFOHdsdFlZelJya0g1aDJCUlNCVDFEUjlVYUtISXFZMXhwV1F0dmQtc3FYclg5amJlYzgtekU4c0stVURkTW1QR2NZX013Q2dQa3JabUlYazc1MkJnc3drX3lhcUlmMDh2MDhYckozbW44cm5YUEV0R3FaTEs0Qlh5NXI1TDQ1SEJhZkdEYlAtTWpTV0h0ZFlHTXp4SS1fQ3FkakhHUnZMeTc4Z1dHT28tQjRKTW1VYk1NcU1BUWMyR2ZKOXhvYUdCTk0tX0ZN?oc=5",
-   "source": "Mathrubhumi English",
-   "date": "2026-12-05T15:44:32+00:00"
+   "title": "India's SpiceJet auditors flag 'significant doubt' over airline's survival",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBod0ZwQjBzemN1S0RfdFFEdVM5ckZwekZGcW5ZcVJaVWNCV25mZkJrN2NXS3UwbE91RFY3aHQ4ZFJadVRjUWFGekRGN3luVzYzXzJkUUlB0gFWQVVfeXFMUGh3RnBCMHN6Y3VLRF90UUR1UzlyRnB6RkZxbllxUlpVY0JXbmZmQms3Y1dLdTBsT3VEVjdodDhkUlp1VGNRYUZ6REY3eW5XNjNfMmRRSUE?oc=5",
+   "source": "Business Recorder",
+   "date": "2026-12-06T08:53:21+00:00"
   },
   {
-   "title": "Delhi-Cochin return flight tickets cost Rs 40,000: Shashi Tharoor slams state of Indian aviation",
-   "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOVXNONldJVWJWb0dMZTlDZTJnZ3p4ZDJDWXBTSTV6VUdMbmgxV0tfVWVTVFp6c1RfZGZOQzBFdWxXc1RJbHUxQmtncFZvSjlKV1VlREtYdUZONDg1SFFYSzBzd2tXYjZuNkNkZjFldFo5ajNhQTZDTUoxaTR4SV9Ec0pMcURELVVzYkVCcWtRV0w4NEUxNUt5cE5kNFE2SHZ5aWJIempCOXlrSDREMmdMT212d0E2ZC1yS1RyQlZxbll1cEh6WGx1MlhOdDZDV0hhanpXUURlTmpJSU92V0VGVnJZTHBBZ3BVd0xua2k0MWJKUlB6TXYycWs2THpJcVROZS1WTWVfenZhN0JoUS1pUmhNcjQxVGQ4Tkp4ZThFajZKZkJuMmJv0gGsAkFVX3lxTE0wcWRQZWFHY283QU1YX2lKekFueTNLc2YwWi1MNkJiV0d3RFZ5aFNSLXEtUmpOWnl6ZWhfWkNleFVITDU2M203QTVqSzh2ek9za3Q4NkpaMVltZ3dsV1pULWtfQTdlNVRCNWNLNmxjYlJjUzZVTXA2S3VnMXJCUFBad3Fua3VXaVRqWFNIejdHbkh0ZHg1RTQ3MGVrMnFaTEdHZXBnelFMTElNeHZNQ1VUTVBQZlpLMFU1M0ZLU2NnTDJVVmZKLUo4VkNncEhmM2tDa29fYjItZElidkdEd0RyY1p0dFJTNXNoRW9saWJXeUdXOGR1ZHZfazZIeC1RYVpib3dZZnJSTm0tdndCOGxXeGhSckxnV29sWHVpR1hNQkRHb2FuZTVXdFoxeQ?oc=5",
+   "title": "India's SpiceJet auditors flag 'significant doubt' over airline's survival",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9PRzVoZ1RqU1daSTQ5ak1WT0lRMnBYWXRBMXREQjlzWllWS19zYkNPRjRiS09ZNE1mbnpxcmloZF9IYl9SMjJqazRfZG9UZ3h50gFWQVVfeXFMUGh3RnBCMHN6Y3VLRF90UUR1UzlyRnB6RkZxbllxUlpVY0JXbmZmQms3Y1dLdTBsT3VEVjdodDhkUlp1VGNRYUZ6REY3eW5XNjNfMmRRSUE?oc=5",
+   "source": "Business Recorder",
+   "date": "2026-12-06T08:53:21+00:00"
+  },
+  {
+   "title": "SpiceJet Crisis: Rs 1,843 Crore Loss, Grounded Planes, And A Fight To Survive",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb25WWDhuYWhOblh4NjMxMlFScDJnellDNVJiN0NTa3lUeHEwcmdSdUd2bkdWeEtKUENKcXlWYTdZdDEyTmtTYmE0cWxYRlNmWEM4cjdRUklCNTNOR3BXY0xLTjhQVFA3YXVfYXRtMVFJWDJ0WTRZV1doQTI4SXZua25wVWhwbGFLRW43Y2tnNVp0ZGt1dk5uUGtrYkUxbFZRWUt1enVSWl94ZXg2LU1LeFZqYVhuU3NxU1E?oc=5",
+   "source": "NDTV",
+   "date": "2026-12-06T08:30:10+00:00"
+  },
+  {
+   "title": "India to reallocate SpiceJet’s 11 daily Dubai flight slots to IndiGo and Air India",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPckthTUZaUnR3NTg4UmJHdWhqT3VfWnlvQlN5YWFMa05QZHlJVUpwclRxTzJ6c2o2a3pDUUxBbHF2YXI4bUhzTlF1RmlnLXZwRzR1ZVh5SURqVkdXTEo2QkFWMGxGZHdQUzlpT0g4VFFmMWdPc2JWSXJyWFlvS2dwTmhNOWsxSm5ZVXRKVUZzRFRTTS1UUGt3WE84WkxxRzdNZDlER2J3anZFWFFxQUhCVzJqX0Z1NlFaWE94OEc5S2RhRjdEMlpybEdWTllmQVhsdmVxSjd5RGZ1ajZBeFHSAeMBQVVfeXFMTzkyRHUyQ1hkdjgwSVB1aDJWWE9ESGY3UXlYeXFYZWVTOGNZWGFEa0o2YTRFaTdVS1ZaRjdmeTZjT3dKN2NSdXl3ejYwMW5IQ3loeER4NWloM0c4dU9pTXZ1M0ZqM0JJa2tKT283YTlkWE1vM3pzOUVpYXdOeThKTW5uLWc4V0FSVGMwV1FzUjNJNXo1ajY1RDI0WG02U19SbDIzLVI2SzRMV0hQUjdjVmFndmpCdXp6TzRhZDZZWnZtNlR2dHFhQTdwTVBRLXNUcVoycXNkekt1Rzg5MFQ5NDlnWkU?oc=5",
    "source": "The Economic Times",
-   "date": "2026-12-05T15:20:32+00:00"
-  },
-  {
-   "title": "Singapore Airlines says it approved up to $936 million in fresh funding for Air India",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1cUtPd2NOc01WLTFreW5xRWRrQ280WkljNzlMZWNGZ0puUGhGZkdLeXROUGV3QmhvMmFjQlg0bnRQVUY5UW8wVHVYLWJNMWFMNXc?oc=5",
-   "source": "Digg",
-   "date": "2026-12-05T14:57:57+00:00"
-  },
-  {
-   "title": "Virgin Atlantic recognises travel trade partners at AIR-mazing India 2026",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZjhXc051NXE2MnFhT1ZmRldFVGJTeHFvRFFxR0FfeUkwQkdueUI4Vy1Gbkh0OE1wNnJMYjZ1R0lubklmaEVXSXVvWE1oN0czWl9DMU9yeVRYb1BVSm80ZmZhd290YkMwSE50bm9GOHVJZDZiWmdIdFUzd1lBbGZQeXNYNWsxNy1aNHQ2N2VDaGkzemJZX1VNUldwNnFDMDdzbkhFdDVpVGpaU1Z2ZUpZaWhRUWlNUQ?oc=5",
-   "source": "BW Hotelier",
-   "date": "2026-12-05T12:47:13+00:00"
+   "date": "2026-12-06T08:28:01+00:00"
   }
  ]
 }
